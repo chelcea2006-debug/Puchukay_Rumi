@@ -4,7 +4,16 @@
 [ext_resource type="PackedScene" uid="uid://c7k3t727kioai" path="res://scenes/world.tscn" id="2_fwbvv"]
 [ext_resource type="Texture2D" uid="uid://df2p3r3852hs2" path="res://resources/Efecto tv 1.png" id="3_fwbvv"]
 
-[node name="Control" type="Control" unique_id=1320560961]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fwbvv"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wm40c"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y40gf"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="Control" type="Control" unique_id=1320560961 node_paths=PackedStringArray("tv_button", "screen_container", "rpg_world")]
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -20,6 +29,9 @@ grow_vertical = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 script = ExtResource("1_fwbvv")
+tv_button = NodePath("tv_button")
+screen_container = NodePath("MarginContainer2/screen_container")
+rpg_world = NodePath("MarginContainer2/screen_container/RPGViewport/rpg_world")
 metadata/_edit_use_anchors_ = true
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2008248711]
@@ -41,16 +53,16 @@ anchor_bottom = 0.85800004
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="SubViewportContainer" type="SubViewportContainer" parent="MarginContainer2" unique_id=1517885298]
+[node name="screen_container" type="SubViewportContainer" parent="MarginContainer2" unique_id=1517885298]
 layout_mode = 2
 
-[node name="SubViewport" type="SubViewport" parent="MarginContainer2/SubViewportContainer" unique_id=1837718283]
+[node name="RPGViewport" type="SubViewport" parent="MarginContainer2/screen_container" unique_id=1837718283]
 handle_input_locally = false
 canvas_item_default_texture_filter = 0
 size = Vector2i(255, 198)
 render_target_update_mode = 4
 
-[node name="World" parent="MarginContainer2/SubViewportContainer/SubViewport" unique_id=1500090895 instance=ExtResource("2_fwbvv")]
+[node name="rpg_world" parent="MarginContainer2/screen_container/RPGViewport" unique_id=1500090895 instance=ExtResource("2_fwbvv")]
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=609514045]
 layout_mode = 1
@@ -67,6 +79,7 @@ expand_mode = 2
 stretch_mode = 5
 
 [node name="ColorRect2" type="ColorRect" parent="." unique_id=784378224]
+visible = false
 layout_mode = 0
 offset_left = -52.0
 offset_top = -60.0
@@ -74,10 +87,19 @@ offset_right = 469.0
 offset_bottom = 301.0
 color = Color(0, 0.09411765, 0.15294118, 0.35686275)
 
-[node name="Button" type="Button" parent="." unique_id=2006593724]
+[node name="tv_button" type="Button" parent="." unique_id=2006593724]
 layout_mode = 0
-offset_left = 331.0
-offset_top = 9.0
-offset_right = 388.0
-offset_bottom = 40.0
+offset_left = 337.0
+offset_top = 14.0
+offset_right = 384.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.95092756, 0.94674736, 0, 1)
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBoxFlat_fwbvv")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wm40c")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y40gf")
 text = "Iniciar"
+
+[connection signal="pressed" from="tv_button" to="." method="_on_tv_button_pressed"]
