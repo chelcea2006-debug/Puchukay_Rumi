@@ -2,8 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://b0w004d2o6ija" path="res://resources/stolen/full tilemap.png" id="2_4wyf3"]
 [ext_resource type="Texture2D" uid="uid://br4ijnoxhxr7l" path="res://resources/tilefloor.png" id="2_rwgxs"]
-[ext_resource type="PackedScene" uid="uid://d317uwxr4c4re" path="res://scenes/cantuña.tscn" id="3_4wyf3"]
+[ext_resource type="PackedScene" uid="uid://d317uwxr4c4re" path="res://scenes/player/cantuña.tscn" id="3_4wyf3"]
 [ext_resource type="PackedScene" uid="uid://esuntpd6apyk" path="res://scenes/player.tscn" id="4_k0juu"]
+[ext_resource type="PackedScene" uid="uid://cehoh1bchdmtf" path="res://scenes/interactables/carta.tscn" id="5_71j4m"]
+[ext_resource type="PackedScene" uid="uid://bq2wish431im" path="res://scenes/npcgeneric.tscn" id="6_qfnet"]
 
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_2lf6f"]
 polygon = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -304,7 +306,14 @@ metadata/_edit_lock_ = true
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1394421500]
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1767032257]
+visible = false
 polygon = PackedVector2Array(-16, -49, -16, -67, 14, -64, 15, -48, 78, -48, 80, -17, 128, -16, 128, 0, 159, 0, 160, 16, 256, 16, 256, -32, 544, -32, 544, 89, 257, 89, 256, 45, 252, 42, 160, 41, 160, 57, 96, 58, 96, 105, -80, 106, -80, -49, -16, -49, -20, -73, -95, -82, -114, 142, 160, 137, 184, 96, 465, 143, 611, 83, 588, -137, 149, -123, -33, -99)
 
 [node name="enemy" parent="." unique_id=2031985943 instance=ExtResource("4_k0juu")]
 position = Vector2(381, 18)
+
+[node name="Area2D" parent="." unique_id=1502572242 instance=ExtResource("5_71j4m")]
+position = Vector2(94, 12)
+
+[node name="npc" parent="." unique_id=900465869 instance=ExtResource("6_qfnet")]
+position = Vector2(34, 81)

@@ -3,15 +3,9 @@
 [ext_resource type="Script" uid="uid://djrlnjtegpdx5" path="res://scenes/testmenu.gd" id="1_fwbvv"]
 [ext_resource type="PackedScene" uid="uid://c7k3t727kioai" path="res://scenes/world.tscn" id="2_fwbvv"]
 [ext_resource type="Texture2D" uid="uid://df2p3r3852hs2" path="res://resources/Efecto tv 1.png" id="3_fwbvv"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fwbvv"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wm40c"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y40gf"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
+[ext_resource type="Texture2D" uid="uid://c4f1gwu6amix7" path="res://resources/boton_normal.png" id="4_qrfnf"]
+[ext_resource type="Texture2D" uid="uid://hs5dpak1at4" path="res://resources/boton_pressed.png" id="5_67jwg"]
+[ext_resource type="Texture2D" uid="uid://3wjj52wcuniv" path="res://resources/boton_hover.png" id="6_wrynm"]
 
 [node name="Control" type="Control" unique_id=1320560961 node_paths=PackedStringArray("tv_button", "screen_container", "rpg_world")]
 layout_mode = 3
@@ -29,7 +23,7 @@ grow_vertical = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 script = ExtResource("1_fwbvv")
-tv_button = NodePath("tv_button")
+tv_button = NodePath("")
 screen_container = NodePath("MarginContainer2/screen_container")
 rpg_world = NodePath("MarginContainer2/screen_container/RPGViewport/rpg_world")
 metadata/_edit_use_anchors_ = true
@@ -87,19 +81,14 @@ offset_right = 469.0
 offset_bottom = 301.0
 color = Color(0, 0.09411765, 0.15294118, 0.35686275)
 
-[node name="tv_button" type="Button" parent="." unique_id=2006593724]
+[node name="tv_button" type="TextureButton" parent="." unique_id=606755328]
 layout_mode = 0
-offset_left = 337.0
-offset_top = 14.0
-offset_right = 384.0
-offset_bottom = 34.0
-theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
-theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0.95092756, 0.94674736, 0, 1)
-theme_override_font_sizes/font_size = 10
-theme_override_styles/normal = SubResource("StyleBoxFlat_fwbvv")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_wm40c")
-theme_override_styles/hover = SubResource("StyleBoxFlat_y40gf")
-text = "Iniciar"
+offset_left = 335.0
+offset_top = 16.0
+offset_right = 383.0
+offset_bottom = 32.0
+texture_normal = ExtResource("4_qrfnf")
+texture_pressed = ExtResource("5_67jwg")
+texture_hover = ExtResource("6_wrynm")
 
 [connection signal="pressed" from="tv_button" to="." method="_on_tv_button_pressed"]

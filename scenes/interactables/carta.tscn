@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cehoh1bchdmtf"]
+
+[ext_resource type="Texture2D" uid="uid://bcy7belxt8xip" path="res://resources/letter.png" id="1_3cl3v"]
+[ext_resource type="Script" uid="uid://bccgao0vo516j" path="res://scenes/interactables/carta.gd" id="1_jldye"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_odqnm"]
+radius = 8.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_odqnm"]
+
+[node name="Area2D" type="Area2D" unique_id=1502572242]
+collision_layer = 8
+collision_mask = 8
+script = ExtResource("1_jldye")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1907406879]
+texture = ExtResource("1_3cl3v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=915177508]
+shape = SubResource("CircleShape2D_odqnm")
+
+[node name="PromptLabel" type="Label" parent="." unique_id=886322248]
+offset_right = 17.0
+offset_bottom = 23.0
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 4
+label_settings = SubResource("LabelSettings_odqnm")
