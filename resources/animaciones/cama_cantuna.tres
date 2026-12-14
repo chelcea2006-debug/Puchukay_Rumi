@@ -1,0 +1,125 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://yh28len1rdi"]
+
+[ext_resource type="Texture2D" uid="uid://bjggha24btxlr" path="res://resources/Export/Nivel1/Animaciones/Cantuña duerme.png" id="1_arte"]
+[ext_resource type="Texture2D" uid="uid://n13ex27h47n1" path="res://resources/Export/Nivel1/Animaciones/Cantuña se despierta.png" id="2_arte"]
+
+[sub_resource type="AtlasTexture" id="despertar_0"]
+atlas = ExtResource("2_arte")
+region = Rect2(0, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="despertar_1"]
+atlas = ExtResource("2_arte")
+region = Rect2(32, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="despertar_2"]
+atlas = ExtResource("2_arte")
+region = Rect2(64, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="despertar_3"]
+atlas = ExtResource("2_arte")
+region = Rect2(96, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="despertar_4"]
+atlas = ExtResource("2_arte")
+region = Rect2(128, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="dormir_0"]
+atlas = ExtResource("1_arte")
+region = Rect2(0, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="dormir_1"]
+atlas = ExtResource("1_arte")
+region = Rect2(32, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="dormir_2"]
+atlas = ExtResource("1_arte")
+region = Rect2(64, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="dormir_3"]
+atlas = ExtResource("1_arte")
+region = Rect2(96, 0, 32, 32)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("despertar_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("despertar_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("despertar_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("despertar_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("despertar_4")
+}],
+"loop": 0,
+"name": &"despertar",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("dormir_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("dormir_3")
+}],
+"loop": 0,
+"name": &"dormir",
+"speed": 5.0
+}]

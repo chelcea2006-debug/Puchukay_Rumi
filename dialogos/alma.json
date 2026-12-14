@@ -1,0 +1,32 @@
+{
+  "mostrar_ronda": false,
+  "turnos": [
+    {
+      "hablante": "Alma en pena",
+      "texto": "¿Has venido a llevarte también nuestros nombres?",
+      "opciones": [
+        {
+          "texto": "Escuchar al alma",
+          "sospecha": -4,
+          "lineas": [
+            {
+              "hablante": "Alma en pena",
+              "texto": "Entonces quédate un momento. Me basta con que alguien recuerde que trabajé aquí."
+            }
+          ]
+        },
+        {
+          "texto": "Retirarte al punto de control",
+          "flag": "alma_retroceder",
+          "sospecha": 5,
+          "lineas": [
+            {
+              "hablante": "Cantuña",
+              "texto": "Será mejor que tome otro camino."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

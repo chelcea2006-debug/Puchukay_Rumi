@@ -1,0 +1,350 @@
+[gd_scene format=3 uid="uid://dd72jjvbv4q8l"]
+
+[ext_resource type="Script" uid="uid://01qkiqb74e0p" path="res://scripts/testmenu.gd" id="1_menu"]
+[ext_resource type="Shader" uid="uid://sa3fqg8w3g2w" path="res://scripts/ui/crt.gdshader" id="2_crt"]
+[ext_resource type="Texture2D" uid="uid://cbnd284fqepo2" path="res://resources/Export/Ui/Televiso.alt.png" id="3_tv"]
+[ext_resource type="Texture2D" uid="uid://cmantlhoontv7" path="res://resources/Export/Ui/boton_normal.png" id="4_normal"]
+[ext_resource type="Texture2D" uid="uid://dnkqm2gba566e" path="res://resources/Export/Ui/boton_pressed.png" id="5_pressed"]
+[ext_resource type="Texture2D" uid="uid://c1a2vh40s7ahk" path="res://resources/Export/Ui/boton_hover.png" id="6_hover"]
+[ext_resource type="Script" uid="uid://deajb3766lrp7" path="res://scripts/ui/hud.gd" id="7_hud"]
+[ext_resource type="PackedScene" path="res://escenas/ui/dialogo.tscn" id="8_dialogo"]
+[ext_resource type="Script" uid="uid://34u0x35vsh6k" path="res://scripts/ui/fade.gd" id="9_fade"]
+[ext_resource type="AudioStream" uid="uid://cv8xfh146icfu" path="res://resources/audio/estatica_encendido.wav" id="10_noise"]
+[ext_resource type="PackedScene" path="res://escenas/ui/perilla.tscn" id="11_perilla"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_crt"]
+shader = ExtResource("2_crt")
+shader_parameter/encendido = 0.0
+shader_parameter/estatica = 0.0050000002375
+shader_parameter/curvatura = 0.070000003325
+shader_parameter/mascara_fosforo = 0.16400000779
+shader_parameter/fuerza_barrido = 0.1
+shader_parameter/brillo = 1.0
+shader_parameter/contraste = 1.0
+shader_parameter/saturacion = 1.0
+shader_parameter/temperatura = 0.0
+shader_parameter/vineta = 0.3250000154375
+
+[node name="TestMenu" type="Control" unique_id=17144606]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Fondo" type="ColorRect" parent="." unique_id=658500363]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="MarcoPantalla" type="MarginContainer" parent="." unique_id=455567993]
+clip_contents = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -344.0
+offset_top = -218.0
+offset_right = 170.0
+offset_bottom = 226.0
+mouse_filter = 2
+
+[node name="screen_container" type="SubViewportContainer" parent="MarcoPantalla" unique_id=1937981964]
+material = SubResource("ShaderMaterial_crt")
+layout_mode = 2
+stretch = true
+
+[node name="RPGViewport" type="SubViewport" parent="MarcoPantalla/screen_container" unique_id=1343869441]
+process_mode = 1
+handle_input_locally = false
+canvas_item_default_texture_filter = 0
+size = Vector2i(514, 444)
+render_target_update_mode = 4
+
+[node name="Escena" type="Node" parent="MarcoPantalla/screen_container/RPGViewport" unique_id=800084295]
+
+[node name="HUD" type="CanvasLayer" parent="MarcoPantalla/screen_container/RPGViewport" unique_id=246354205]
+visible = false
+script = ExtResource("7_hud")
+
+[node name="Dialogo" parent="MarcoPantalla/screen_container/RPGViewport" unique_id=72117895 instance=ExtResource("8_dialogo")]
+
+[node name="Fade" type="CanvasLayer" parent="MarcoPantalla/screen_container/RPGViewport" unique_id=1419387078]
+script = ExtResource("9_fade")
+
+[node name="Prologo" type="Control" parent="MarcoPantalla/screen_container/RPGViewport" unique_id=1678936618]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Negro" type="ColorRect" parent="MarcoPantalla/screen_container/RPGViewport/Prologo" unique_id=20370266]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.02, 0.02, 0.02, 1)
+
+[node name="Texto" type="Label" parent="MarcoPantalla/screen_container/RPGViewport/Prologo" unique_id=333515939]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 52.0
+offset_right = -52.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.89, 0.87, 0.81, 1)
+theme_override_font_sizes/font_size = 18
+text = "- Quito, 1574 -
+Dicen que al atrio de San Francisco le falta una piedra…
+y que no fueron manos humanas las que lo levantaron."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Carcasa" type="MarginContainer" parent="." unique_id=2086112063]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="Carcasa" unique_id=1146154129]
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("3_tv")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="tv_button" type="TextureButton" parent="." unique_id=2130667441]
+layout_mode = 0
+offset_left = 670.0
+offset_top = 34.0
+offset_right = 766.0
+offset_bottom = 66.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("4_normal")
+texture_pressed = ExtResource("5_pressed")
+texture_hover = ExtResource("6_hover")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Volumen" parent="." unique_id=857053122 instance=ExtResource("11_perilla")]
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = true
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+oversampling_with_scale = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_repeat = 0
+material = null
+use_parent_material = false
+custom_maximum_size = Vector2(-1, -1)
+propagate_maximum_size = false
+clip_contents = false
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 670.0
+offset_top = 94.0
+offset_right = 766.0
+offset_bottom = 190.0
+grow_horizontal = 1
+grow_vertical = 1
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+pivot_offset_ratio = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+offset_transform_enabled = false
+offset_transform_position = Vector2(0, 0)
+offset_transform_position_ratio = Vector2(0, 0)
+offset_transform_scale = Vector2(1, 1)
+offset_transform_rotation = 0.0
+offset_transform_pivot = Vector2(0, 0)
+offset_transform_pivot_ratio = Vector2(0.5, 0.5)
+offset_transform_visual_only = true
+localize_numeral_system = true
+layout_direction = 0
+translation_context = &""
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+focus_behavior_recursive = 0
+mouse_filter = 0
+mouse_behavior_recursive = 0
+mouse_force_pass_scroll_events = true
+accessibility_name = ""
+accessibility_description = ""
+accessibility_live = 0
+accessibility_controls_nodes = Array[NodePath]([])
+accessibility_described_by_nodes = Array[NodePath]([])
+accessibility_labeled_by_nodes = Array[NodePath]([])
+accessibility_flow_to_nodes = Array[NodePath]([])
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+page = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+sensibilidad = 0.2
+
+[node name="Rotulo" parent="Volumen" index="2"]
+visible = false
+layout_mode = 0
+offset_top = 0.0
+offset_bottom = 23.0
+text = "Volumen"
+
+[node name="Brillo" parent="." unique_id=510694456 instance=ExtResource("11_perilla")]
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = true
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+oversampling_with_scale = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_repeat = 0
+material = null
+use_parent_material = false
+custom_maximum_size = Vector2(-1, -1)
+propagate_maximum_size = false
+clip_contents = false
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 670.0
+offset_top = 198.0
+offset_right = 766.0
+offset_bottom = 294.0
+grow_horizontal = 1
+grow_vertical = 1
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+pivot_offset_ratio = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+offset_transform_enabled = false
+offset_transform_position = Vector2(0, 0)
+offset_transform_position_ratio = Vector2(0, 0)
+offset_transform_scale = Vector2(1, 1)
+offset_transform_rotation = 0.0
+offset_transform_pivot = Vector2(0, 0)
+offset_transform_pivot_ratio = Vector2(0.5, 0.5)
+offset_transform_visual_only = true
+localize_numeral_system = true
+layout_direction = 0
+translation_context = &""
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+focus_behavior_recursive = 0
+mouse_filter = 0
+mouse_behavior_recursive = 0
+mouse_force_pass_scroll_events = true
+accessibility_name = ""
+accessibility_description = ""
+accessibility_live = 0
+accessibility_controls_nodes = Array[NodePath]([])
+accessibility_described_by_nodes = Array[NodePath]([])
+accessibility_labeled_by_nodes = Array[NodePath]([])
+accessibility_flow_to_nodes = Array[NodePath]([])
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+page = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+sensibilidad = 0.2
+
+[node name="Rotulo" parent="Brillo" index="2"]
+visible = false
+layout_mode = 0
+offset_top = 0.0
+offset_bottom = 23.0
+text = "Brillo"
+
+[node name="Estatica" type="AudioStreamPlayer" parent="." unique_id=491683158]
+stream = ExtResource("10_noise")
+volume_db = -12.0
+
+[connection signal="value_changed" from="Volumen" to="." method="_cambiar_volumen"]
+[connection signal="value_changed" from="Brillo" to="." method="_cambiar_brillo"]
+
+[editable path="Volumen"]
+[editable path="Brillo"]

@@ -1,0 +1,117 @@
+[gd_resource type="AudioStreamRandomizer" format=3]
+
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_05757_05804.wav" id="1"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_06369_06416.wav" id="2"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_07116_07162.wav" id="3"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_08339_08385.wav" id="4"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_09306_09352.wav" id="5"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_10673_10719.wav" id="6"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_11655_11701.wav" id="7"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_12398_12444.wav" id="8"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_13581_13628.wav" id="9"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_14791_14837.wav" id="10"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_15590_15636.wav" id="11"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_16692_16738.wav" id="12"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_17856_17902.wav" id="13"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_18665_18711.wav" id="14"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_19557_19604.wav" id="15"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_20536_20582.wav" id="16"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_21424_21470.wav" id="17"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_22764_22810.wav" id="18"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_23487_23533.wav" id="19"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_24404_24450.wav" id="20"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_25340_25386.wav" id="21"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_26501_26548.wav" id="22"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_27359_27405.wav" id="23"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_28888_28935.wav" id="24"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_29486_29532.wav" id="25"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_30700_30746.wav" id="26"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_31720_31766.wav" id="27"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_32845_32891.wav" id="28"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_33187_33234.wav" id="29"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_34384_34431.wav" id="30"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_35428_35474.wav" id="31"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_36190_36236.wav" id="32"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_37502_37549.wav" id="33"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_38468_38514.wav" id="34"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_39606_39652.wav" id="35"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_40739_40785.wav" id="36"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_41535_41581.wav" id="37"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_42801_42847.wav" id="38"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_43204_43251.wav" id="39"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_44134_44180.wav" id="40"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_45603_45649.wav" id="41"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_50013_50060.wav" id="42"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_52913_52960.wav" id="43"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_55760_55808.wav" id="44"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_57852_57898.wav" id="45"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_60832_60879.wav" id="46"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_64007_64054.wav" id="47"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_66867_66913.wav" id="48"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_69904_69951.wav" id="49"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_72303_72355.wav" id="50"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_74444_74491.wav" id="51"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_76773_76819.wav" id="52"]
+[ext_resource type="AudioStream" path="res://sonidos/dialogo/tecla_77681_77727.wav" id="53"]
+
+[resource]
+resource_name = "Tecleos de máquina de escribir"
+playback_mode = 0
+random_pitch_semitones = 0.8
+random_volume_offset_db = 1.0
+streams_count = 53
+stream_0/stream = ExtResource("1")
+stream_1/stream = ExtResource("2")
+stream_2/stream = ExtResource("3")
+stream_3/stream = ExtResource("4")
+stream_4/stream = ExtResource("5")
+stream_5/stream = ExtResource("6")
+stream_6/stream = ExtResource("7")
+stream_7/stream = ExtResource("8")
+stream_8/stream = ExtResource("9")
+stream_9/stream = ExtResource("10")
+stream_10/stream = ExtResource("11")
+stream_11/stream = ExtResource("12")
+stream_12/stream = ExtResource("13")
+stream_13/stream = ExtResource("14")
+stream_14/stream = ExtResource("15")
+stream_15/stream = ExtResource("16")
+stream_16/stream = ExtResource("17")
+stream_17/stream = ExtResource("18")
+stream_18/stream = ExtResource("19")
+stream_19/stream = ExtResource("20")
+stream_20/stream = ExtResource("21")
+stream_21/stream = ExtResource("22")
+stream_22/stream = ExtResource("23")
+stream_23/stream = ExtResource("24")
+stream_24/stream = ExtResource("25")
+stream_25/stream = ExtResource("26")
+stream_26/stream = ExtResource("27")
+stream_27/stream = ExtResource("28")
+stream_28/stream = ExtResource("29")
+stream_29/stream = ExtResource("30")
+stream_30/stream = ExtResource("31")
+stream_31/stream = ExtResource("32")
+stream_32/stream = ExtResource("33")
+stream_33/stream = ExtResource("34")
+stream_34/stream = ExtResource("35")
+stream_35/stream = ExtResource("36")
+stream_36/stream = ExtResource("37")
+stream_37/stream = ExtResource("38")
+stream_38/stream = ExtResource("39")
+stream_39/stream = ExtResource("40")
+stream_40/stream = ExtResource("41")
+stream_41/stream = ExtResource("42")
+stream_42/stream = ExtResource("43")
+stream_43/stream = ExtResource("44")
+stream_44/stream = ExtResource("45")
+stream_45/stream = ExtResource("46")
+stream_46/stream = ExtResource("47")
+stream_47/stream = ExtResource("48")
+stream_48/stream = ExtResource("49")
+stream_49/stream = ExtResource("50")
+stream_50/stream = ExtResource("51")
+stream_51/stream = ExtResource("52")
+stream_52/stream = ExtResource("53")
+metadata/fuente = "kave_msri · typewriter-sound-effect-312919.mp3"
+metadata/recortes = "Los nombres de los WAV indican los milisegundos inicial y final en la grabación original."

@@ -1,0 +1,48 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://8poj6yan54sr"]
+
+[ext_resource type="Texture2D" uid="uid://dfe7at7fnnlx8" path="res://resources/derivados/fraile_contorno.png" id="1_arte"]
+
+[sub_resource type="AtlasTexture" id="caminar_0"]
+atlas = ExtResource("1_arte")
+region = Rect2(0, 0, 20, 24)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="caminar_1"]
+atlas = ExtResource("1_arte")
+region = Rect2(20, 0, 20, 24)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="idle_0"]
+atlas = ExtResource("1_arte")
+region = Rect2(0, 0, 20, 24)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="idle_1"]
+atlas = ExtResource("1_arte")
+region = Rect2(20, 0, 20, 24)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("caminar_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("caminar_1")
+}],
+"loop": 1,
+"name": &"caminar",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("idle_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_1")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 3.0
+}]

@@ -1,0 +1,48 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://2blrhfjiqyca"]
+
+[ext_resource type="Texture2D" uid="uid://cp4m6t5m05lj1" path="res://resources/derivados/puerta_taller.png" id="1_arte"]
+
+[sub_resource type="AtlasTexture" id="abrir_0"]
+atlas = ExtResource("1_arte")
+region = Rect2(0, 0, 22, 28)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="abrir_1"]
+atlas = ExtResource("1_arte")
+region = Rect2(22, 0, 22, 28)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="abrir_2"]
+atlas = ExtResource("1_arte")
+region = Rect2(44, 0, 22, 28)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="cerrada_0"]
+atlas = ExtResource("1_arte")
+region = Rect2(0, 0, 22, 28)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("abrir_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("abrir_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("abrir_2")
+}],
+"loop": 0,
+"name": &"abrir",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("cerrada_0")
+}],
+"loop": 0,
+"name": &"cerrada",
+"speed": 1.0
+}]

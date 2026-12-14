@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/combate/cargador.gd" id="1_cargador"]
+[ext_resource type="Script" path="res://scripts/objetos/animacion_enemigo.gd" id="2_sprite"]
+[ext_resource type="SpriteFrames" path="res://resources/animaciones/cargador.tres" id="3_frames"]
+
+[sub_resource type="CircleShape2D" id="Cuerpo"]
+radius = 5.0
+
+[node name="Cargador" type="CharacterBody2D" groups=["cargadores"]]
+collision_layer = 4
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("1_cargador")
+
+[node name="Cuerpo" type="CollisionShape2D" parent="."]
+shape = SubResource("Cuerpo")
+
+[node name="Animacion" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -8)
+sprite_frames = ExtResource("3_frames")
+animation = &"idle"
+script = ExtResource("2_sprite")

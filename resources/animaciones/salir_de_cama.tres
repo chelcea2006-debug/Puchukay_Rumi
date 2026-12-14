@@ -1,0 +1,107 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d1dc0ldlyhdew"]
+
+[ext_resource type="Texture2D" uid="uid://c2h3ie4ggirq2" path="res://resources/Export/Nivel1/Animaciones/Canuña sale de la cama.png" id="1_arte"]
+
+[sub_resource type="AtlasTexture" id="salir_0"]
+atlas = ExtResource("1_arte")
+region = Rect2(0, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_1"]
+atlas = ExtResource("1_arte")
+region = Rect2(64, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_2"]
+atlas = ExtResource("1_arte")
+region = Rect2(128, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_3"]
+atlas = ExtResource("1_arte")
+region = Rect2(192, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_4"]
+atlas = ExtResource("1_arte")
+region = Rect2(256, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_5"]
+atlas = ExtResource("1_arte")
+region = Rect2(320, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_6"]
+atlas = ExtResource("1_arte")
+region = Rect2(384, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_7"]
+atlas = ExtResource("1_arte")
+region = Rect2(448, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_8"]
+atlas = ExtResource("1_arte")
+region = Rect2(512, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_9"]
+atlas = ExtResource("1_arte")
+region = Rect2(576, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_10"]
+atlas = ExtResource("1_arte")
+region = Rect2(640, 0, 64, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="salir_11"]
+atlas = ExtResource("1_arte")
+region = Rect2(704, 0, 64, 64)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("salir_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_8")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_9")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_10")
+}, {
+"duration": 1.0,
+"texture": SubResource("salir_11")
+}],
+"loop": 0,
+"name": &"salir",
+"speed": 12.0
+}]

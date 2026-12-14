@@ -1,0 +1,181 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/puzzle_planos.gd" id="1"]
+[ext_resource type="Texture2D" path="res://resources/Export/Nivel1/Mapa rompecabeza.png" id="2"]
+
+[sub_resource type="AtlasTexture" id="Pieza1"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Pieza2"]
+atlas = ExtResource("2")
+region = Rect2(16, 0, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Pieza3"]
+atlas = ExtResource("2")
+region = Rect2(0, 16, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Pieza4"]
+atlas = ExtResource("2")
+region = Rect2(16, 16, 16, 16)
+filter_clip = true
+
+[sub_resource type="StyleBoxFlat" id="Normal"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.3, 0.25, 0.2, 1)
+
+[sub_resource type="StyleBoxFlat" id="Cursor"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.9, 0.4, 1)
+
+[sub_resource type="StyleBoxFlat" id="Tomado"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.5, 0.1, 1)
+
+[node name="PuzzlePlanos" type="CanvasLayer"]
+layer = 25
+script = ExtResource("1")
+piezas = Array[Texture2D]([SubResource("Pieza1"), SubResource("Pieza2"), SubResource("Pieza3"), SubResource("Pieza4")])
+marco_normal = SubResource("Normal")
+marco_cursor = SubResource("Cursor")
+marco_tomado = SubResource("Tomado")
+
+[node name="Fondo" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.75)
+
+[node name="Titulo" type="Label" parent="."]
+anchor_right = 1.0
+offset_left = 48.0
+offset_top = 42.0
+offset_right = -48.0
+offset_bottom = 82.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 18
+text = "Los planos del atrio están rotos. Ordena las piezas."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Ayuda" type="Label" parent="."]
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = -80.0
+offset_right = -48.0
+offset_bottom = -40.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+theme_override_font_sizes/font_size = 18
+text = "Flechas: mover   ·   Enter: tomar / intercambiar"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Tablero" type="GridContainer" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -135.0
+offset_top = -134.0
+offset_right = 133.0
+offset_bottom = 134.0
+mouse_filter = 2
+texture_filter = 1
+columns = 2
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 4
+
+[node name="Celda1" type="Panel" parent="Tablero"]
+custom_minimum_size = Vector2(132, 132)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Normal")
+
+[node name="Textura" type="TextureRect" parent="Tablero/Celda1"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+mouse_filter = 2
+texture = SubResource("Pieza1")
+expand_mode = 1
+
+[node name="Celda2" type="Panel" parent="Tablero"]
+custom_minimum_size = Vector2(132, 132)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Normal")
+
+[node name="Textura" type="TextureRect" parent="Tablero/Celda2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+mouse_filter = 2
+texture = SubResource("Pieza2")
+expand_mode = 1
+
+[node name="Celda3" type="Panel" parent="Tablero"]
+custom_minimum_size = Vector2(132, 132)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Normal")
+
+[node name="Textura" type="TextureRect" parent="Tablero/Celda3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+mouse_filter = 2
+texture = SubResource("Pieza3")
+expand_mode = 1
+
+[node name="Celda4" type="Panel" parent="Tablero"]
+custom_minimum_size = Vector2(132, 132)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Normal")
+
+[node name="Textura" type="TextureRect" parent="Tablero/Celda4"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+mouse_filter = 2
+texture = SubResource("Pieza4")
+expand_mode = 1

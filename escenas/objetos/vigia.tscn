@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/objetos/vigia.gd" id="1_vigia"]
+[ext_resource type="Script" path="res://scripts/objetos/animacion_enemigo.gd" id="2_sprite"]
+[ext_resource type="SpriteFrames" path="res://resources/animaciones/alma.tres" id="3_frames"]
+
+[node name="Vigia" type="Node2D"]
+z_index = 1
+script = ExtResource("1_vigia")
+
+[node name="Animacion" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -10)
+sprite_frames = ExtResource("3_frames")
+animation = &"idle"
+script = ExtResource("2_sprite")

@@ -1,0 +1,587 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://scripts/niveles/nivel3_criptas.gd" id="Nivel"]
+[ext_resource type="PackedScene" path="res://escenas/player.tscn" id="Jugador"]
+[ext_resource type="Script" path="res://scripts/objetos/interactuable.gd" id="Interaccion"]
+[ext_resource type="PackedScene" path="res://escenas/objetos/altar_piedra.tscn" id="Altar"]
+[ext_resource type="PackedScene" path="res://escenas/objetos/vigia.tscn" id="Vigia"]
+[ext_resource type="Texture2D" path="res://resources/Export/Nivel2-3/velas encendidas.png" id="Vela"]
+[ext_resource type="Texture2D" path="res://resources/Export/Nivel2-3/cruzmadera.png" id="Cruz"]
+[ext_resource type="Script" path="res://scripts/objetos/luz_vela.gd" id="Titilar"]
+[ext_resource type="Texture2D" path="res://resources/arte/retablo.png" id="Retablo"]
+[ext_resource type="Texture2D" path="res://resources/Export/Nivel2-3/pila de calaveras amarilla.png" id="Calaveras"]
+[ext_resource type="Texture2D" path="res://resources/Export/Nivel2-3/calavera.amarilla.png" id="Calavera"]
+[ext_resource type="Texture2D" path="res://resources/Export/Ui/items/Contrato.png" id="Carta"]
+[ext_resource type="SpriteFrames" path="res://resources/animaciones/fraile_taller.tres" id="Fraile"]
+[ext_resource type="Script" path="res://scripts/objetos/escribano.gd" id="Escribano"]
+[ext_resource type="Texture2D" path="res://resources/Export/Nivel2-3/Mapa.png" id="Cantera"]
+[ext_resource type="Texture2D" path="res://resources/derivados/muros_criptas.png" id="Muros"]
+[ext_resource type="Texture2D" path="res://resources/Export/Extras/barril.png" id="obj_0"]
+[ext_resource type="Texture2D" path="res://resources/Export/Extras/cruz.png" id="obj_1"]
+[ext_resource type="Texture2D" path="res://resources/Export/Extras/escoba.png" id="obj_2"]
+[ext_resource type="Texture2D" path="res://resources/Export/Instrumentos/bombo.png" id="obj_3"]
+[ext_resource type="Texture2D" path="res://resources/Export/Instrumentos/matraca.png" id="obj_4"]
+[ext_resource type="Texture2D" path="res://resources/Export/Instrumentos/quena.png" id="obj_5"]
+[ext_resource type="Texture2D" path="res://resources/Export/Instrumentos/rondador.png" id="obj_6"]
+[ext_resource type="Texture2D" path="res://resources/Export/Nivel2-3/calavera.amarilla.png" id="obj_7"]
+
+[sub_resource type="TileSetAtlasSource" id="PisoCantera"]
+texture = ExtResource("Cantera")
+12:10/0 = 0
+12:11/0 = 0
+13:10/0 = 0
+13:11/0 = 0
+14:10/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="MurosOrientados"]
+texture = ExtResource("Muros")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="Baldosas"]
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 0
+sources/0 = SubResource("PisoCantera")
+sources/1 = SubResource("MurosOrientados")
+
+[sub_resource type="Gradient" id="GradienteLuz"]
+colors = PackedColorArray(1, 0.8, 0.45, 1, 1, 0.5, 0.2, 0)
+
+[sub_resource type="GradientTexture2D" id="TexturaLuz"]
+gradient = SubResource("GradienteLuz")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="RectangleShape2D" id="GatilloOferta"]
+size = Vector2(16, 64)
+
+[node name="Nivel3_criptas" type="Node2D"]
+script = ExtResource("Nivel")
+limites = Rect2(0, 0, 640, 288)
+oscuro = true
+ambiente = "criptas"
+
+[node name="Oscuridad" type="CanvasModulate" parent="."]
+color = Color(0.3, 0.27, 0.38, 1)
+
+[node name="Piso" type="TileMapLayer" parent="."]
+z_index = -10
+tile_map_data = PackedByteArray("AAABAAEAAAANAAsAAAACAAEAAAAOAAoAAAADAAEAAAANAAsAAAAEAAEAAAAMAAsAAAAFAAEAAAANAAsAAAAHAAEAAAANAAsAAAAIAAEAAAAMAAsAAAAJAAEAAAANAAsAAAAKAAEAAAAMAAsAAAALAAEAAAANAAsAAAAMAAEAAAAMAAsAAAANAAEAAAAOAAoAAAAOAAEAAAAMAAsAAAAPAAEAAAANAAsAAAARAAEAAAANAAsAAAASAAEAAAAMAAsAAAATAAEAAAANAAsAAAAUAAEAAAAMAAsAAAAVAAEAAAANAAsAAAAWAAEAAAAMAAsAAAAXAAEAAAANAAsAAAAYAAEAAAAOAAoAAAAZAAEAAAANAAsAAAAaAAEAAAAMAAsAAAAcAAEAAAAMAAsAAAAdAAEAAAANAAsAAAAeAAEAAAAMAAsAAAAfAAEAAAANAAsAAAAgAAEAAAAMAAsAAAAhAAEAAAANAAsAAAAiAAEAAAAMAAsAAAAjAAEAAAAOAAoAAAAkAAEAAAAMAAsAAAAlAAEAAAANAAsAAAAmAAEAAAAMAAsAAAABAAIAAAANAAoAAAACAAIAAAAMAAoAAAADAAIAAAANAAoAAAAEAAIAAAAOAAoAAAAFAAIAAAANAAoAAAAHAAIAAAANAAoAAAAIAAIAAAAMAAoAAAAJAAIAAAANAAoAAAAKAAIAAAAMAAoAAAALAAIAAAANAAoAAAAMAAIAAAAMAAoAAAANAAIAAAANAAoAAAAOAAIAAAAMAAoAAAAPAAIAAAAOAAoAAAARAAIAAAANAAoAAAASAAIAAAAMAAoAAAATAAIAAAANAAoAAAAUAAIAAAAMAAoAAAAVAAIAAAANAAoAAAAWAAIAAAAMAAoAAAAXAAIAAAANAAoAAAAYAAIAAAAMAAoAAAAZAAIAAAANAAoAAAAaAAIAAAAOAAoAAAAcAAIAAAAMAAoAAAAdAAIAAAANAAoAAAAeAAIAAAAMAAoAAAAfAAIAAAANAAoAAAAgAAIAAAAMAAoAAAAhAAIAAAANAAoAAAAiAAIAAAAMAAoAAAAjAAIAAAANAAoAAAAkAAIAAAAMAAoAAAAlAAIAAAAOAAoAAAAmAAIAAAAMAAoAAAABAAMAAAANAAsAAAACAAMAAAAMAAsAAAADAAMAAAANAAsAAAAEAAMAAAAMAAsAAAAFAAMAAAANAAsAAAAHAAMAAAANAAsAAAAIAAMAAAAMAAsAAAAJAAMAAAANAAsAAAAMAAMAAAAMAAsAAAANAAMAAAANAAsAAAAOAAMAAAAMAAsAAAAPAAMAAAANAAsAAAARAAMAAAAOAAoAAAASAAMAAAAMAAsAAAATAAMAAAANAAsAAAAUAAMAAAAMAAsAAAAXAAMAAAANAAsAAAAYAAMAAAAMAAsAAAAZAAMAAAANAAsAAAAaAAMAAAAMAAsAAAAcAAMAAAAOAAoAAAAdAAMAAAANAAsAAAAeAAMAAAAMAAsAAAAfAAMAAAANAAsAAAAkAAMAAAAMAAsAAAAlAAMAAAANAAsAAAAmAAMAAAAMAAsAAAABAAQAAAANAAoAAAACAAQAAAAMAAoAAAADAAQAAAANAAoAAAAEAAQAAAAMAAoAAAAFAAQAAAANAAoAAAAGAAQAAAAMAAoAAAAHAAQAAAANAAoAAAAIAAQAAAAOAAoAAAAJAAQAAAANAAoAAAALAAQAAAANAAoAAAAMAAQAAAAMAAoAAAANAAQAAAANAAoAAAAOAAQAAAAMAAoAAAAPAAQAAAANAAoAAAAQAAQAAAAMAAoAAAARAAQAAAANAAoAAAASAAQAAAAMAAoAAAATAAQAAAAOAAoAAAAUAAQAAAAMAAoAAAAWAAQAAAAMAAoAAAAXAAQAAAANAAoAAAAYAAQAAAAMAAoAAAAZAAQAAAANAAoAAAAaAAQAAAAMAAoAAAAbAAQAAAANAAoAAAAcAAQAAAAMAAoAAAAdAAQAAAANAAoAAAAeAAQAAAAOAAoAAAAgAAQAAAAMAAoAAAAhAAQAAAANAAoAAAAiAAQAAAAMAAoAAAAjAAQAAAANAAoAAAAkAAQAAAAMAAoAAAAlAAQAAAANAAoAAAAmAAQAAAAMAAoAAAADAAUAAAANAAsAAAAEAAUAAAAMAAsAAAAHAAUAAAANAAsAAAAIAAUAAAAMAAsAAAAJAAUAAAANAAsAAAALAAUAAAANAAsAAAAMAAUAAAAMAAsAAAANAAUAAAANAAsAAAASAAUAAAAMAAsAAAATAAUAAAANAAsAAAAUAAUAAAAMAAsAAAAWAAUAAAAMAAsAAAAXAAUAAAANAAsAAAAYAAUAAAAMAAsAAAAdAAUAAAANAAsAAAAeAAUAAAAMAAsAAAAgAAUAAAAOAAoAAAAhAAUAAAANAAsAAAAiAAUAAAAMAAsAAAABAAYAAAAOAAoAAAACAAYAAAAMAAoAAAADAAYAAAANAAoAAAAEAAYAAAAMAAoAAAAFAAYAAAANAAoAAAAHAAYAAAANAAoAAAAIAAYAAAAMAAoAAAAJAAYAAAANAAoAAAALAAYAAAANAAoAAAAMAAYAAAAOAAoAAAANAAYAAAANAAoAAAAPAAYAAAANAAoAAAAQAAYAAAAMAAoAAAASAAYAAAAMAAoAAAATAAYAAAANAAoAAAAUAAYAAAAMAAoAAAAWAAYAAAAMAAoAAAAXAAYAAAAOAAoAAAAYAAYAAAAMAAoAAAAaAAYAAAAMAAoAAAAbAAYAAAANAAoAAAAcAAYAAAAMAAoAAAAdAAYAAAANAAoAAAAeAAYAAAAMAAoAAAAgAAYAAAAMAAoAAAAhAAYAAAANAAoAAAAiAAYAAAAOAAoAAAAjAAYAAAANAAoAAAAkAAYAAAAMAAoAAAAlAAYAAAANAAoAAAAmAAYAAAAMAAoAAAABAAcAAAANAAsAAAACAAcAAAAMAAsAAAADAAcAAAAOAAoAAAAEAAcAAAAMAAsAAAAFAAcAAAANAAsAAAALAAcAAAANAAsAAAAMAAcAAAAMAAsAAAANAAcAAAANAAsAAAAPAAcAAAANAAsAAAAQAAcAAAAMAAsAAAASAAcAAAAMAAsAAAATAAcAAAANAAsAAAAUAAcAAAAMAAsAAAAaAAcAAAAMAAsAAAAbAAcAAAANAAsAAAAcAAcAAAAMAAsAAAAdAAcAAAANAAsAAAAeAAcAAAAMAAsAAAAiAAcAAAAMAAsAAAAjAAcAAAANAAsAAAAkAAcAAAAOAAoAAAAlAAcAAAANAAsAAAAmAAcAAAAMAAsAAAABAAgAAAANAAoAAAACAAgAAAAMAAoAAAADAAgAAAANAAoAAAAEAAgAAAAMAAoAAAAFAAgAAAAOAAoAAAAHAAgAAAANAAoAAAAIAAgAAAAMAAoAAAAJAAgAAAANAAoAAAAKAAgAAAAMAAoAAAALAAgAAAANAAoAAAAMAAgAAAAMAAoAAAANAAgAAAANAAoAAAAPAAgAAAANAAoAAAAQAAgAAAAOAAoAAAASAAgAAAAMAAoAAAATAAgAAAANAAoAAAAUAAgAAAAMAAoAAAAVAAgAAAANAAoAAAAWAAgAAAAMAAoAAAAXAAgAAAANAAoAAAAYAAgAAAAMAAoAAAAZAAgAAAANAAoAAAAaAAgAAAAMAAoAAAAbAAgAAAAOAAoAAAAcAAgAAAAMAAoAAAAdAAgAAAANAAoAAAAeAAgAAAAMAAoAAAAgAAgAAAAMAAoAAAAhAAgAAAANAAoAAAAiAAgAAAAMAAoAAAAjAAgAAAANAAoAAAAkAAgAAAAMAAoAAAAlAAgAAAANAAoAAAAmAAgAAAAOAAoAAAABAAkAAAANAAsAAAACAAkAAAAMAAsAAAADAAkAAAANAAsAAAAEAAkAAAAMAAsAAAAFAAkAAAANAAsAAAAHAAkAAAAOAAoAAAAIAAkAAAAMAAsAAAAJAAkAAAANAAsAAAAPAAkAAAANAAsAAAAQAAkAAAAMAAsAAAAYAAkAAAAMAAsAAAAZAAkAAAANAAsAAAAaAAkAAAAMAAsAAAAcAAkAAAAMAAsAAAAdAAkAAAAOAAoAAAAeAAkAAAAMAAsAAAAgAAkAAAAMAAsAAAAhAAkAAAANAAsAAAAiAAkAAAAMAAsAAAAlAAkAAAANAAsAAAAmAAkAAAAMAAsAAAACAAoAAAAMAAoAAAAHAAoAAAANAAoAAAAIAAoAAAAMAAoAAAAJAAoAAAAOAAoAAAALAAoAAAANAAoAAAAMAAoAAAAMAAoAAAANAAoAAAANAAoAAAAOAAoAAAAMAAoAAAAPAAoAAAANAAoAAAAQAAoAAAAMAAoAAAARAAoAAAANAAoAAAASAAoAAAAMAAoAAAATAAoAAAANAAoAAAAUAAoAAAAOAAoAAAAVAAoAAAANAAoAAAAWAAoAAAAMAAoAAAAYAAoAAAAMAAoAAAAZAAoAAAANAAoAAAAaAAoAAAAMAAoAAAAcAAoAAAAMAAoAAAAdAAoAAAANAAoAAAAeAAoAAAAMAAoAAAAgAAoAAAAMAAoAAAAhAAoAAAANAAoAAAAiAAoAAAAMAAoAAAAkAAoAAAAMAAoAAAAlAAoAAAANAAoAAAAmAAoAAAAMAAoAAAABAAsAAAANAAsAAAACAAsAAAAMAAsAAAADAAsAAAANAAsAAAAEAAsAAAAMAAsAAAAFAAsAAAANAAsAAAAHAAsAAAANAAsAAAAIAAsAAAAMAAsAAAAJAAsAAAANAAsAAAALAAsAAAAOAAoAAAAMAAsAAAAMAAsAAAANAAsAAAANAAsAAAAUAAsAAAAMAAsAAAAVAAsAAAANAAsAAAAWAAsAAAAOAAoAAAAYAAsAAAAMAAsAAAAZAAsAAAANAAsAAAAaAAsAAAAMAAsAAAAgAAsAAAAMAAsAAAAhAAsAAAAOAAoAAAAiAAsAAAAMAAsAAAAkAAsAAAAMAAsAAAAlAAsAAAANAAsAAAAmAAsAAAAMAAsAAAABAAwAAAANAAoAAAACAAwAAAAOAAoAAAADAAwAAAANAAoAAAAEAAwAAAAMAAoAAAAFAAwAAAANAAoAAAAHAAwAAAANAAoAAAAIAAwAAAAMAAoAAAAJAAwAAAANAAoAAAAKAAwAAAAMAAoAAAALAAwAAAANAAoAAAAMAAwAAAAMAAoAAAANAAwAAAAOAAoAAAAPAAwAAAANAAoAAAAQAAwAAAAMAAoAAAARAAwAAAANAAoAAAASAAwAAAAMAAoAAAAUAAwAAAAMAAoAAAAVAAwAAAANAAoAAAAWAAwAAAAMAAoAAAAXAAwAAAANAAoAAAAYAAwAAAAOAAoAAAAZAAwAAAANAAoAAAAaAAwAAAAMAAoAAAAcAAwAAAAMAAoAAAAdAAwAAAANAAoAAAAeAAwAAAAMAAoAAAAfAAwAAAANAAoAAAAgAAwAAAAMAAoAAAAhAAwAAAANAAoAAAAiAAwAAAAMAAoAAAAkAAwAAAAMAAoAAAAlAAwAAAANAAoAAAAmAAwAAAAMAAoAAAABAA0AAAANAAsAAAACAA0AAAAMAAsAAAADAA0AAAANAAsAAAAEAA0AAAAOAAoAAAAFAA0AAAANAAsAAAALAA0AAAANAAsAAAAMAA0AAAAMAAsAAAANAA0AAAANAAsAAAAPAA0AAAAOAAoAAAAQAA0AAAAMAAsAAAARAA0AAAANAAsAAAASAA0AAAAMAAsAAAAYAA0AAAAMAAsAAAAZAA0AAAANAAsAAAAaAA0AAAAOAAoAAAAcAA0AAAAMAAsAAAAdAA0AAAANAAsAAAAeAA0AAAAMAAsAAAAhAA0AAAANAAsAAAAiAA0AAAAMAAsAAAAkAA0AAAAMAAsAAAAlAA0AAAAOAAoAAAAmAA0AAAAMAAsAAAABAA4AAAANAAoAAAACAA4AAAAMAAoAAAADAA4AAAANAAoAAAAEAA4AAAAMAAoAAAAFAA4AAAANAAoAAAAGAA4AAAAOAAoAAAAHAA4AAAANAAoAAAAIAA4AAAAMAAoAAAAJAA4AAAANAAoAAAAKAA4AAAAMAAoAAAALAA4AAAANAAoAAAAMAA4AAAAMAAoAAAANAA4AAAANAAoAAAAPAA4AAAANAAoAAAAQAA4AAAAMAAoAAAARAA4AAAAOAAoAAAASAA4AAAAMAAoAAAAUAA4AAAAMAAoAAAAVAA4AAAANAAoAAAAWAA4AAAAMAAoAAAAXAA4AAAANAAoAAAAYAA4AAAAMAAoAAAAZAA4AAAANAAoAAAAaAA4AAAAMAAoAAAAbAA4AAAANAAoAAAAcAA4AAAAOAAoAAAAdAA4AAAANAAoAAAAeAA4AAAAMAAoAAAAgAA4AAAAMAAoAAAAhAA4AAAANAAoAAAAiAA4AAAAMAAoAAAAjAA4AAAANAAoAAAAkAA4AAAAMAAoAAAAlAA4AAAANAAoAAAAmAA4AAAAMAAoAAAAHAA8AAAANAAsAAAAIAA8AAAAOAAoAAAAJAA8AAAANAAsAAAAPAA8AAAANAAsAAAAQAA8AAAAMAAsAAAARAA8AAAANAAsAAAASAA8AAAAMAAsAAAAUAA8AAAAMAAsAAAAVAA8AAAANAAsAAAAWAA8AAAAMAAsAAAAgAA8AAAAMAAsAAAAhAA8AAAANAAsAAAAiAA8AAAAMAAsAAAAlAA8AAAANAAsAAAAmAA8AAAAMAAsAAAABABAAAAANAAoAAAACABAAAAAMAAoAAAADABAAAAANAAoAAAAEABAAAAAMAAoAAAAFABAAAAANAAoAAAAGABAAAAAMAAoAAAAHABAAAAANAAoAAAAIABAAAAAMAAoAAAAJABAAAAANAAoAAAAKABAAAAAOAAoAAAALABAAAAANAAoAAAAMABAAAAAMAAoAAAANABAAAAANAAoAAAAOABAAAAAMAAoAAAAPABAAAAANAAoAAAAQABAAAAAMAAoAAAARABAAAAANAAoAAAASABAAAAAMAAoAAAATABAAAAANAAoAAAAUABAAAAAMAAoAAAAVABAAAAAOAAoAAAAWABAAAAAMAAoAAAAXABAAAAANAAoAAAAYABAAAAAMAAoAAAAZABAAAAANAAoAAAAaABAAAAAMAAoAAAAbABAAAAANAAoAAAAcABAAAAAMAAoAAAAdABAAAAANAAoAAAAeABAAAAAMAAoAAAAfABAAAAANAAoAAAAgABAAAAAOAAoAAAAhABAAAAANAAoAAAAiABAAAAAMAAoAAAAkABAAAAAMAAoAAAAlABAAAAANAAoAAAAmABAAAAAMAAoAAAA=")
+tile_set = SubResource("Baldosas")
+collision_enabled = false
+
+[node name="Paredes" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAAAAAAAAQAAAAAAAAABAAAAAQAEAAAAAAACAAAAAQAEAAAAAAADAAAAAQAEAAAAAAAEAAAAAQAEAAAAAAAFAAAAAQAEAAAAAAAGAAAAAQAAAAAAAAAHAAAAAQAEAAAAAAAIAAAAAQAEAAAAAAAJAAAAAQAEAAAAAAAKAAAAAQAEAAAAAAALAAAAAQAEAAAAAAAMAAAAAQAEAAAAAAANAAAAAQAEAAAAAAAOAAAAAQAEAAAAAAAPAAAAAQAEAAAAAAAQAAAAAQAAAAAAAAARAAAAAQAEAAAAAAASAAAAAQAEAAAAAAATAAAAAQAEAAAAAAAUAAAAAQAEAAAAAAAVAAAAAQAEAAAAAAAWAAAAAQAEAAAAAAAXAAAAAQAEAAAAAAAYAAAAAQAEAAAAAAAZAAAAAQAEAAAAAAAaAAAAAQAEAAAAAAAbAAAAAQAAAAAAAAAcAAAAAQAEAAAAAAAdAAAAAQAEAAAAAAAeAAAAAQAEAAAAAAAfAAAAAQAEAAAAAAAgAAAAAQAEAAAAAAAhAAAAAQAEAAAAAAAiAAAAAQAEAAAAAAAjAAAAAQAEAAAAAAAkAAAAAQAEAAAAAAAlAAAAAQAEAAAAAAAmAAAAAQAEAAAAAAAnAAAAAQAAAAAAAAAAAAEAAQACAAAAAAAGAAEAAQACAAEAAAAQAAEAAQACAAEAAAAbAAEAAQACAAEAAAAnAAEAAQAAAAEAAAAAAAIAAQACAAAAAAAGAAIAAQACAAEAAAAQAAIAAQACAAEAAAAbAAIAAQACAAEAAAAnAAIAAQAAAAEAAAAAAAMAAQACAAAAAAAGAAMAAQAGAAEAAAAKAAMAAQABAAEAAAALAAMAAQAHAAAAAAAQAAMAAQAGAAEAAAAVAAMAAQABAAEAAAAWAAMAAQAHAAAAAAAbAAMAAQAGAAEAAAAgAAMAAQAFAAEAAAAhAAMAAQAFAAAAAAAiAAMAAQAFAAAAAAAjAAMAAQAHAAAAAAAnAAMAAQAAAAEAAAAAAAQAAQACAAAAAAAKAAQAAQACAAEAAAAVAAQAAQACAAEAAAAfAAQAAQADAAEAAAAnAAQAAQAAAAEAAAAAAAUAAQAAAAAAAAABAAUAAQAFAAAAAAACAAUAAQAHAAAAAAAFAAUAAQAFAAEAAAAGAAUAAQADAAAAAAAKAAUAAQACAAEAAAAOAAUAAQABAAEAAAAPAAUAAQAFAAAAAAAQAAUAAQAFAAAAAAARAAUAAQADAAAAAAAVAAUAAQACAAEAAAAZAAUAAQABAAEAAAAaAAUAAQAFAAAAAAAbAAUAAQAFAAAAAAAcAAUAAQAHAAAAAAAfAAUAAQACAAEAAAAjAAUAAQAFAAEAAAAkAAUAAQAFAAAAAAAlAAUAAQAFAAAAAAAmAAUAAQAFAAAAAAAnAAUAAQAAAAAAAAAAAAYAAQACAAAAAAAGAAYAAQACAAEAAAAKAAYAAQACAAEAAAAOAAYAAQACAAEAAAARAAYAAQACAAEAAAAVAAYAAQACAAEAAAAZAAYAAQACAAEAAAAfAAYAAQACAAEAAAAnAAYAAQAAAAEAAAAAAAcAAQACAAAAAAAGAAcAAQAAAAEAAAAHAAcAAQAFAAAAAAAIAAcAAQAFAAAAAAAJAAcAAQAFAAAAAAAKAAcAAQAGAAAAAAAOAAcAAQACAAEAAAARAAcAAQACAAEAAAAVAAcAAQAEAAEAAAAWAAcAAQAFAAAAAAAXAAcAAQAFAAAAAAAYAAcAAQAFAAAAAAAZAAcAAQAGAAAAAAAfAAcAAQAAAAEAAAAgAAcAAQAFAAAAAAAhAAcAAQAHAAAAAAAnAAcAAQAAAAEAAAAAAAgAAQACAAAAAAAGAAgAAQACAAEAAAAOAAgAAQACAAEAAAARAAgAAQACAAEAAAAfAAgAAQACAAEAAAAnAAgAAQAAAAEAAAAAAAkAAQACAAAAAAAGAAkAAQACAAEAAAAKAAkAAQABAAEAAAALAAkAAQAFAAAAAAAMAAkAAQAFAAAAAAANAAkAAQAFAAAAAAAOAAkAAQAGAAAAAAARAAkAAQAEAAEAAAASAAkAAQAFAAAAAAATAAkAAQAFAAAAAAAUAAkAAQAFAAAAAAAVAAkAAQAFAAAAAAAWAAkAAQAFAAAAAAAXAAkAAQADAAAAAAAbAAkAAQADAAEAAAAfAAkAAQACAAEAAAAjAAkAAQABAAEAAAAkAAkAAQAHAAAAAAAnAAkAAQAAAAEAAAAAAAoAAQAAAAAAAAABAAoAAQAHAAAAAAADAAoAAQAFAAEAAAAEAAoAAQAFAAAAAAAFAAoAAQAFAAAAAAAGAAoAAQACAAAAAAAKAAoAAQACAAEAAAAXAAoAAQACAAEAAAAbAAoAAQACAAEAAAAfAAoAAQACAAEAAAAjAAoAAQACAAEAAAAnAAoAAQAAAAEAAAAAAAsAAQACAAAAAAAGAAsAAQACAAEAAAAKAAsAAQAGAAEAAAAOAAsAAQABAAEAAAAPAAsAAQAFAAAAAAAQAAsAAQAFAAAAAAARAAsAAQAFAAAAAAASAAsAAQAFAAAAAAATAAsAAQADAAAAAAAXAAsAAQAGAAEAAAAbAAsAAQAAAAEAAAAcAAsAAQAFAAAAAAAdAAsAAQAFAAAAAAAeAAsAAQAFAAAAAAAfAAsAAQAGAAAAAAAjAAsAAQACAAEAAAAnAAsAAQAAAAEAAAAAAAwAAQACAAAAAAAGAAwAAQACAAEAAAAOAAwAAQACAAEAAAATAAwAAQACAAEAAAAbAAwAAQACAAEAAAAjAAwAAQACAAEAAAAnAAwAAQAAAAEAAAAAAA0AAQACAAAAAAAGAA0AAQAEAAEAAAAHAA0AAQAFAAAAAAAIAA0AAQAFAAAAAAAJAA0AAQAFAAAAAAAKAA0AAQAHAAAAAAAOAA0AAQACAAEAAAATAA0AAQAAAAEAAAAUAA0AAQAFAAAAAAAVAA0AAQAFAAAAAAAWAA0AAQAFAAAAAAAXAA0AAQAHAAAAAAAbAA0AAQAGAAEAAAAfAA0AAQABAAEAAAAgAA0AAQAHAAAAAAAjAA0AAQAGAAEAAAAnAA0AAQAAAAEAAAAAAA4AAQACAAAAAAAOAA4AAQACAAEAAAATAA4AAQACAAEAAAAfAA4AAQACAAEAAAAnAA4AAQAAAAEAAAAAAA8AAQAAAAAAAAABAA8AAQAFAAAAAAACAA8AAQAFAAAAAAADAA8AAQAFAAAAAAAEAA8AAQAFAAAAAAAFAA8AAQAFAAAAAAAGAA8AAQAHAAAAAAAKAA8AAQAFAAEAAAALAA8AAQAFAAAAAAAMAA8AAQAFAAAAAAANAA8AAQAFAAAAAAAOAA8AAQAGAAAAAAATAA8AAQAGAAEAAAAXAA8AAQAFAAEAAAAYAA8AAQAFAAAAAAAZAA8AAQAFAAAAAAAaAA8AAQAFAAAAAAAbAA8AAQAFAAAAAAAcAA8AAQAFAAAAAAAdAA8AAQAFAAAAAAAeAA8AAQAFAAAAAAAfAA8AAQAGAAAAAAAjAA8AAQABAAEAAAAkAA8AAQAHAAAAAAAnAA8AAQAAAAEAAAAAABAAAQACAAAAAAAjABAAAQACAAEAAAAnABAAAQAAAAEAAAAAABEAAQAAAAAAAAABABEAAQABAAAAAAACABEAAQABAAAAAAADABEAAQABAAAAAAAEABEAAQABAAAAAAAFABEAAQABAAAAAAAGABEAAQABAAAAAAAHABEAAQABAAAAAAAIABEAAQABAAAAAAAJABEAAQABAAAAAAAKABEAAQABAAAAAAALABEAAQABAAAAAAAMABEAAQABAAAAAAANABEAAQABAAAAAAAOABEAAQABAAAAAAAPABEAAQABAAAAAAAQABEAAQABAAAAAAARABEAAQABAAAAAAASABEAAQABAAAAAAATABEAAQABAAAAAAAUABEAAQABAAAAAAAVABEAAQABAAAAAAAWABEAAQABAAAAAAAXABEAAQABAAAAAAAYABEAAQABAAAAAAAZABEAAQABAAAAAAAaABEAAQABAAAAAAAbABEAAQABAAAAAAAcABEAAQABAAAAAAAdABEAAQABAAAAAAAeABEAAQABAAAAAAAfABEAAQABAAAAAAAgABEAAQABAAAAAAAhABEAAQABAAAAAAAiABEAAQABAAAAAAAjABEAAQAAAAAAAAAkABEAAQABAAAAAAAlABEAAQABAAAAAAAmABEAAQABAAAAAAAnABEAAQAAAAAAAAA=")
+tile_set = SubResource("Baldosas")
+
+[node name="Inicio" type="Marker2D" parent="."]
+position = Vector2(24, 24)
+
+[node name="Jugador" parent="." instance=ExtResource("Jugador")]
+position = Vector2(24, 24)
+
+[node name="Decoracion" type="Node2D" parent="."]
+
+[node name="Retablo01" type="Sprite2D" parent="Decoracion"]
+position = Vector2(184, 32)
+texture = ExtResource("Retablo")
+offset = Vector2(0, -20)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Retablo01"]
+position = Vector2(0, -24)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.6
+script = ExtResource("Titilar")
+energia = 0.6
+
+[node name="Retablo02" type="Sprite2D" parent="Decoracion"]
+position = Vector2(360, 32)
+texture = ExtResource("Retablo")
+offset = Vector2(0, -20)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Retablo02"]
+position = Vector2(0, -24)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.6
+script = ExtResource("Titilar")
+energia = 0.6
+
+[node name="Retablo03" type="Sprite2D" parent="Decoracion"]
+position = Vector2(584, 32)
+texture = ExtResource("Retablo")
+offset = Vector2(0, -20)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Retablo03"]
+position = Vector2(0, -24)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.6
+script = ExtResource("Titilar")
+energia = 0.6
+
+[node name="Retablo04" type="Sprite2D" parent="Decoracion"]
+position = Vector2(584, 112)
+texture = ExtResource("Retablo")
+offset = Vector2(0, -20)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Retablo04"]
+position = Vector2(0, -24)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.6
+script = ExtResource("Titilar")
+energia = 0.6
+
+[node name="Retablo05" type="Sprite2D" parent="Decoracion"]
+position = Vector2(56, 192)
+texture = ExtResource("Retablo")
+offset = Vector2(0, -20)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Retablo05"]
+position = Vector2(0, -24)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.6
+script = ExtResource("Titilar")
+energia = 0.6
+
+[node name="Vela01" type="Sprite2D" parent="Decoracion"]
+position = Vector2(152, 32)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela01"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela02" type="Sprite2D" parent="Decoracion"]
+position = Vector2(216, 32)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela02"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela03" type="Sprite2D" parent="Decoracion"]
+position = Vector2(328, 32)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela03"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela04" type="Sprite2D" parent="Decoracion"]
+position = Vector2(392, 32)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela04"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela05" type="Sprite2D" parent="Decoracion"]
+position = Vector2(552, 32)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela05"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela06" type="Sprite2D" parent="Decoracion"]
+position = Vector2(616, 32)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela06"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela07" type="Sprite2D" parent="Decoracion"]
+position = Vector2(24, 112)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela07"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela08" type="Sprite2D" parent="Decoracion"]
+position = Vector2(88, 112)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela08"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela09" type="Sprite2D" parent="Decoracion"]
+position = Vector2(552, 112)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela09"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela10" type="Sprite2D" parent="Decoracion"]
+position = Vector2(616, 112)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela10"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela11" type="Sprite2D" parent="Decoracion"]
+position = Vector2(24, 192)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela11"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela12" type="Sprite2D" parent="Decoracion"]
+position = Vector2(88, 192)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela12"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela13" type="Sprite2D" parent="Decoracion"]
+position = Vector2(264, 224)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela13"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Vela14" type="Sprite2D" parent="Decoracion"]
+position = Vector2(296, 240)
+texture = ExtResource("Vela")
+offset = Vector2(0, -8)
+
+[node name="Luz" type="PointLight2D" parent="Decoracion/Vela14"]
+position = Vector2(0, -10)
+color = Color(1, 0.75, 0.45, 1)
+texture = SubResource("TexturaLuz")
+texture_scale = 1.6
+energy = 0.8
+script = ExtResource("Titilar")
+energia = 0.8
+
+[node name="Calaveras01" type="Sprite2D" parent="Decoracion"]
+position = Vector2(200, 144)
+texture = ExtResource("Calaveras")
+offset = Vector2(0, -8)
+
+[node name="Calaveras02" type="Sprite2D" parent="Decoracion"]
+position = Vector2(72, 160)
+texture = ExtResource("Calaveras")
+offset = Vector2(0, -8)
+
+[node name="Calaveras03" type="Sprite2D" parent="Decoracion"]
+position = Vector2(392, 240)
+texture = ExtResource("Calaveras")
+offset = Vector2(0, -8)
+
+[node name="Calaveras04" type="Sprite2D" parent="Decoracion"]
+position = Vector2(152, 272)
+texture = ExtResource("Calaveras")
+offset = Vector2(0, -8)
+
+[node name="Calaveras05" type="Sprite2D" parent="Decoracion"]
+position = Vector2(472, 272)
+texture = ExtResource("Calaveras")
+offset = Vector2(0, -8)
+
+[node name="Cruz01" type="Sprite2D" parent="Decoracion"]
+position = Vector2(408, 144)
+texture = ExtResource("Cruz")
+offset = Vector2(0, -8)
+
+[node name="Cruz02" type="Sprite2D" parent="Decoracion"]
+position = Vector2(536, 208)
+texture = ExtResource("Cruz")
+offset = Vector2(0, -8)
+
+[node name="Cruz03" type="Sprite2D" parent="Decoracion"]
+position = Vector2(40, 240)
+texture = ExtResource("Cruz")
+offset = Vector2(0, -8)
+
+[node name="Altar" parent="." instance=ExtResource("Altar")]
+position = Vector2(56, 40)
+id = "altar2"
+
+[node name="Paginas" type="Node2D" parent="."]
+
+[node name="Pagina1" type="Area2D" parent="Paginas"]
+position = Vector2(520, 24)
+script = ExtResource("Interaccion")
+id = "1"
+pista = "Leer página"
+
+[node name="Contrato" type="Sprite2D" parent="Paginas/Pagina1"]
+position = Vector2(0, 0)
+texture = ExtResource("Carta")
+
+[node name="Pagina2" type="Area2D" parent="Paginas"]
+position = Vector2(56, 120)
+script = ExtResource("Interaccion")
+id = "2"
+pista = "Leer página"
+
+[node name="Contrato" type="Sprite2D" parent="Paginas/Pagina2"]
+position = Vector2(0, 0)
+texture = ExtResource("Carta")
+
+[node name="Pagina3" type="Area2D" parent="Paginas"]
+position = Vector2(280, 216)
+script = ExtResource("Interaccion")
+id = "3"
+pista = "Leer página"
+
+[node name="Contrato" type="Sprite2D" parent="Paginas/Pagina3"]
+position = Vector2(0, 0)
+texture = ExtResource("Carta")
+
+[node name="FraileFalso" type="Node2D" parent="."]
+position = Vector2(56, 206)
+
+[node name="Sombra" type="Polygon2D" parent="FraileFalso"]
+color = Color(0, 0, 0, 0.5)
+polygon = PackedVector2Array(-3, 0, 3, 0, 8, 12, 7, 17, 3, 12, -3, 12, -7, 17, -8, 12)
+
+[node name="Animacion" type="AnimatedSprite2D" parent="FraileFalso"]
+position = Vector2(0, -11)
+sprite_frames = ExtResource("Fraile")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Hablar" type="Area2D" parent="FraileFalso"]
+position = Vector2(0, -8)
+script = ExtResource("Interaccion")
+radio = 18.0
+
+[node name="Escribano" type="Node2D" parent="."]
+position = Vector2(264, 172)
+script = ExtResource("Escribano")
+
+[node name="Almas" type="Node2D" parent="."]
+
+[node name="alma_a" parent="Almas" instance=ExtResource("Vigia")]
+position = Vector2(280, 24)
+puntos = PackedVector2Array(0, 0, 128, 0, 128, 16, 0, 16)
+alcance = 56.0
+angulo = 60.0
+velocidad = 26.0
+
+[node name="alma_b" parent="Almas" instance=ExtResource("Vigia")]
+position = Vector2(296, 136)
+puntos = PackedVector2Array(0, 0, 160, 0)
+alcance = 56.0
+angulo = 60.0
+velocidad = 26.0
+
+[node name="alma_c" parent="Almas" instance=ExtResource("Vigia")]
+position = Vector2(536, 136)
+puntos = PackedVector2Array(0, 0, 0, 96)
+alcance = 56.0
+angulo = 60.0
+velocidad = 26.0
+
+[node name="Nicho" type="Area2D" parent="."]
+position = Vector2(600, 264)
+script = ExtResource("Interaccion")
+radio = 16.0
+pista = "Mirar nicho"
+
+[node name="Calavera" type="Sprite2D" parent="Nicho"]
+position = Vector2(3, 0)
+texture = ExtResource("Calavera")
+
+[node name="OfertaDiablo" type="Area2D" parent="."]
+position = Vector2(104, 64)
+collision_layer = 0
+
+[node name="Forma" type="CollisionShape2D" parent="OfertaDiablo"]
+shape = SubResource("GatilloOferta")
+
+[node name="Instrumentos" type="Node2D" parent="."]
+
+[node name="Bombo1" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(472, 136)
+flip_h = true
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_3")
+
+[node name="Matraca1" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(344, 184)
+flip_h = true
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_4")
+
+[node name="Quena1" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(40, 136)
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_5")
+
+[node name="Rondador1" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(488, 40)
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_6")
+
+[node name="Bombo2" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(200, 200)
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_3")
+
+[node name="Matraca2" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(280, 248)
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_4")
+
+[node name="Calavera1" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(392, 56)
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_7")
+
+[node name="Calavera2" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(408, 152)
+flip_h = true
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_7")
+
+[node name="Cruz1" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(600, 56)
+flip_h = true
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_1")
+
+[node name="Escoba1" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(200, 120)
+flip_h = true
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_2")
+
+[node name="Barril1" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(568, 120)
+flip_h = true
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_0")
+
+[node name="Calavera3" type="Sprite2D" parent="Instrumentos"]
+position = Vector2(136, 152)
+flip_h = true
+modulate = Color(0.92, 0.9, 0.88, 1)
+texture = ExtResource("obj_7")

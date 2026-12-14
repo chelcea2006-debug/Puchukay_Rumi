@@ -1,0 +1,149 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://br6dd670hd2n3"]
+
+[ext_resource type="Texture2D" uid="uid://evidilhixrr" path="res://resources/Export/Enemigo con latigo y cabeza/Enemigo con látigo y cabeza.png" id="1_sheet"]
+[ext_resource type="Texture2D" uid="uid://mh1g1lj27phs" path="res://resources/Export/Enemigo con latigo y cabeza/Enemigo con látigo y cabeza abajo.png" id="2_sheet"]
+[ext_resource type="Texture2D" uid="uid://b4qmwvpt1r8fw" path="res://resources/Export/Enemigo con latigo y cabeza/Enemigo con látigo y cabeza arriba.png" id="3_sheet"]
+[ext_resource type="Texture2D" uid="uid://beylh2pa66uft" path="res://resources/Export/Enemigo con latigo y cabeza/Enemigo con látigo y cabeza de lado.png" id="4_sheet"]
+
+[sub_resource type="AtlasTexture" id="down_0"]
+atlas = ExtResource("2_sheet")
+region = Rect2(0, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="down_1"]
+atlas = ExtResource("2_sheet")
+region = Rect2(16, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="down_2"]
+atlas = ExtResource("2_sheet")
+region = Rect2(32, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="down_3"]
+atlas = ExtResource("2_sheet")
+region = Rect2(48, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="idle_0"]
+atlas = ExtResource("1_sheet")
+region = Rect2(0, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="idle_1"]
+atlas = ExtResource("1_sheet")
+region = Rect2(16, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="idle_2"]
+atlas = ExtResource("1_sheet")
+region = Rect2(32, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="idle_3"]
+atlas = ExtResource("1_sheet")
+region = Rect2(48, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="right_0"]
+atlas = ExtResource("4_sheet")
+region = Rect2(0, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="right_1"]
+atlas = ExtResource("4_sheet")
+region = Rect2(16, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="right_2"]
+atlas = ExtResource("4_sheet")
+region = Rect2(32, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="up_0"]
+atlas = ExtResource("3_sheet")
+region = Rect2(0, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="up_1"]
+atlas = ExtResource("3_sheet")
+region = Rect2(16, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="up_2"]
+atlas = ExtResource("3_sheet")
+region = Rect2(32, 0, 16, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="up_3"]
+atlas = ExtResource("3_sheet")
+region = Rect2(48, 0, 16, 17)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("down_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("down_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("down_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("down_3")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("idle_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_3")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("right_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("right_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("right_2")
+}],
+"loop": 1,
+"name": &"right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("up_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("up_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("up_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("up_3")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 8.0
+}]

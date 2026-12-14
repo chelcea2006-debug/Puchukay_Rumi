@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/objetos/altar.gd" id="1"]
+[ext_resource type="Texture2D" path="res://resources/Export/Nivel2-3/altar vacio.png" id="2"]
+[ext_resource type="Texture2D" path="res://resources/Export/Nivel2-3/velas encendidas.png" id="3"]
+[ext_resource type="Texture2D" path="res://resources/Export/Nivel2-3/velas apagadas.png" id="4"]
+
+[node name="AltarPiedra" type="Area2D"]
+script = ExtResource("1")
+radio = 18.0
+
+[node name="Base" type="Sprite2D" parent="."]
+position = Vector2(0, -9)
+texture = ExtResource("2")
+
+[node name="VelasEncendidas" type="Sprite2D" parent="."]
+position = Vector2(-8, -12)
+texture = ExtResource("3")
+
+[node name="VelasApagadas" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-8, -12)
+texture = ExtResource("4")

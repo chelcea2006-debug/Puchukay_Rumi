@@ -1,0 +1,30 @@
+{
+  "variantes": [
+    {
+      "cuando": {
+        "flags": {
+          "carta": false
+        }
+      },
+      "lineas": [
+        {
+          "hablante": "Fraile",
+          "texto": "Ave María, Cantuña. Los padres franciscanos me mandan a recordarte el trato."
+        },
+        {
+          "hablante": "Fraile",
+          "texto": "Mañana al amanecer vence el plazo. Si el atrio no está terminado… irás a la cárcel."
+        },
+        {
+          "hablante": "Cantuña",
+          "texto": "¿Mañana, taita? ¡Pero si faltan cientos de piedras… rumikuna!"
+        },
+        {
+          "hablante": "Fraile",
+          "texto": "Te dejo la carta del padre guardián. Que Dios te acompañe esta noche, hijo… la vas a necesitar."
+        }
+      ],
+      "al_cerrar": "carta"
+    }
+  ]
+}

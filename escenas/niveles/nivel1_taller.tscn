@@ -1,0 +1,513 @@
+[gd_scene format=4 uid="uid://b4385w1543yci"]
+
+[ext_resource type="Script" uid="uid://2enfby8uc078" path="res://scripts/niveles/nivel1_taller.gd" id="2_n"]
+[ext_resource type="Texture2D" uid="uid://cr3ohsl2q8vs6" path="res://resources/Export/Nivel1/Cuarto Cantuña.png" id="3_8utd8"]
+[ext_resource type="PackedScene" uid="uid://br16k077w2e6d" path="res://escenas/player.tscn" id="3_p"]
+[ext_resource type="Texture2D" uid="uid://cxgf74blcjrs6" path="res://resources/Export/Nivel1/tortuga.final.pixel.png" id="3_wyw6d"]
+[ext_resource type="Script" uid="uid://cu8fan67spiy1" path="res://scripts/objetos/interactuable.gd" id="4_i"]
+[ext_resource type="SpriteFrames" uid="uid://q0wgoy10ohyp" path="res://resources/animaciones/diablo_mapa.tres" id="7_d"]
+[ext_resource type="Texture2D" uid="uid://pnnj2a782ps" path="res://resources/Export/Ui/items/Carta.png" id="8_c"]
+[ext_resource type="Shader" uid="uid://b0iwqyofw367" path="res://scripts/ui/contorno.gdshader" id="9_contorno"]
+[ext_resource type="Texture2D" uid="uid://c8vsiwaqob04a" path="res://resources/Export/Nivel1/Plano.png" id="9_i"]
+[ext_resource type="PackedScene" path="res://escenas/objetos/despertar_cantuna.tscn" id="10_cama"]
+[ext_resource type="PackedScene" path="res://escenas/objetos/puerta_taller.tscn" id="11_puerta"]
+[ext_resource type="SpriteFrames" uid="uid://8poj6yan54sr" path="res://resources/animaciones/fraile_taller.tres" id="12_fraile"]
+[ext_resource type="Texture2D" uid="uid://dq0ntmikuexah" path="res://resources/Export/Nivel1/cajonerachiquita.png" id="13_cajonera"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wyw6d"]
+texture = ExtResource("3_8utd8")
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+6:8/0 = 0
+4:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+6:11/0 = 0
+4:12/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+14:0/0 = 0
+17:0/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+14:1/0 = 0
+17:1/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+9:7/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+1:9/0 = 0
+3:9/0 = 0
+0:10/0 = 0
+2:10/0 = 0
+2:11/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_odqnm"]
+sources/0 = SubResource("TileSetAtlasSource_wyw6d")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pyaeb"]
+texture = ExtResource("3_8utd8")
+10:0/0 = 0
+11:0/0 = 0
+14:0/0 = 0
+17:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+14:1/0 = 0
+17:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+9:7/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+1:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+0:10/0 = 0
+2:10/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_1j6jb"]
+sources/2 = SubResource("TileSetAtlasSource_pyaeb")
+
+[sub_resource type="Gradient" id="GradienteLuzDiablo"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="LuzDiablo"]
+gradient = SubResource("GradienteLuzDiablo")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="ShaderMaterial" id="ContornoPlanos"]
+shader = ExtResource("9_contorno")
+shader_parameter/color = Color(0.91, 0.79, 0.65, 1)
+shader_parameter/ampliar_bordes = true
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vkvjw"]
+texture = ExtResource("3_8utd8")
+10:0/0 = 0
+11:0/0 = 0
+14:0/0 = 0
+17:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+14:1/0 = 0
+17:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+9:7/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+1:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+0:10/0 = 0
+2:10/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_nfuv2"]
+sources/0 = SubResource("TileSetAtlasSource_vkvjw")
+
+[node name="Nivel1Taller" type="Node2D" unique_id=744368501]
+script = ExtResource("2_n")
+limites = Rect2(32, -4, 256, 201)
+ambiente = "taller"
+
+[node name="Oscuridad" type="CanvasModulate" parent="." unique_id=1704343218]
+color = Color(0.91, 0.86, 0.81, 1)
+
+[node name="Paredes_suelo(real)" type="TileMapLayer" parent="." unique_id=1299863321]
+tile_map_data = PackedByteArray("AAAEAAQAAAACAAQAAAAEAAUAAAADAAQAAAAFAAQAAAADAAQAAAAFAAUAAAADAAUAAAAGAAQAAAACAAQAAAAGAAUAAAACAAUAAAAHAAQAAAADAAQAAAAHAAUAAAADAAUAAAAIAAQAAAACAAQAAAAIAAUAAAACAAUAAAAJAAQAAAADAAQAAAAJAAUAAAADAAUAAAAKAAQAAAACAAQAAAAKAAUAAAACAAUAAAALAAQAAAADAAQAAAALAAUAAAADAAUAAAAMAAQAAAACAAQAAAAMAAUAAAACAAUAAAANAAQAAAADAAQAAAANAAUAAAADAAUAAAAOAAQAAAACAAQAAAAOAAUAAAACAAUAAAAPAAQAAAACAAQAAAAPAAUAAAACAAUAAAAQAAUAAAADAAUAAAAEAAYAAAADAAQAAAAEAAcAAAADAAUAAAAFAAYAAAADAAQAAAAFAAcAAAADAAUAAAAGAAYAAAACAAQAAAAGAAcAAAACAAUAAAAHAAYAAAADAAQAAAAHAAcAAAADAAUAAAAIAAYAAAACAAQAAAAIAAcAAAACAAUAAAAJAAYAAAACAAQAAAAJAAcAAAACAAUAAAAKAAYAAAADAAQAAAAKAAcAAAADAAUAAAALAAYAAAACAAQAAAALAAcAAAACAAUAAAAMAAYAAAADAAQAAAAMAAcAAAADAAUAAAANAAYAAAADAAQAAAANAAcAAAADAAUAAAAOAAYAAAACAAQAAAAOAAcAAAACAAUAAAAPAAYAAAACAAQAAAAPAAcAAAACAAUAAAAQAAYAAAADAAQAAAAQAAcAAAADAAUAAAADAAUAAAACAAQAAAADAAYAAAACAAQAAAADAAcAAAACAAUAAAADAAgAAAACAAQAAAADAAkAAAACAAUAAAAEAAgAAAADAAQAAAAEAAkAAAACAAQAAAAFAAgAAAACAAQAAAAFAAkAAAADAAQAAAAGAAgAAAADAAQAAAAGAAkAAAACAAQAAAAHAAgAAAACAAQAAAAHAAkAAAADAAQAAAAIAAgAAAADAAQAAAAIAAkAAAACAAQAAAAJAAgAAAACAAQAAAAJAAkAAAADAAQAAAAKAAgAAAADAAQAAAAKAAkAAAACAAQAAAALAAgAAAACAAQAAAALAAkAAAADAAQAAAAMAAgAAAADAAQAAAAMAAkAAAACAAQAAAANAAgAAAACAAQAAAANAAkAAAADAAQAAAAOAAgAAAADAAQAAAAOAAkAAAACAAQAAAAPAAgAAAACAAQAAAAPAAkAAAADAAQAAAAQAAgAAAADAAQAAAAQAAkAAAADAAUAAAAEAAoAAAACAAUAAAAFAAoAAAADAAUAAAAGAAoAAAACAAUAAAAHAAoAAAADAAUAAAAIAAoAAAACAAUAAAAJAAoAAAADAAUAAAAKAAoAAAACAAUAAAALAAoAAAADAAUAAAAMAAoAAAACAAUAAAANAAoAAAADAAUAAAAOAAoAAAACAAUAAAAPAAoAAAADAAUAAAAEAAIAAAACAAIAAAAEAAMAAAACAAMAAAAFAAIAAAADAAIAAAAFAAMAAAADAAMAAAAGAAIAAAACAAIAAAAGAAMAAAACAAMAAAAHAAIAAAADAAIAAAAHAAMAAAADAAMAAAAIAAIAAAACAAIAAAAIAAMAAAACAAMAAAAJAAIAAAADAAIAAAAJAAMAAAADAAMAAAAKAAIAAAACAAIAAAAKAAMAAAACAAMAAAALAAIAAAADAAIAAAALAAMAAAADAAMAAAAMAAIAAAACAAIAAAAMAAMAAAACAAMAAAANAAIAAAADAAIAAAANAAMAAAADAAMAAAAOAAIAAAACAAIAAAAOAAMAAAACAAMAAAAPAAIAAAADAAIAAAAPAAMAAAADAAMAAAAEAAEAAAACAAEAAAAFAAEAAAADAAEAAAAGAAEAAAAEAAEAAAAHAAEAAAAFAAEAAAAIAAEAAAACAAEAAAAJAAEAAAADAAEAAAAKAAEAAAAEAAEAAAALAAEAAAAFAAEAAAAMAAEAAAACAAEAAAANAAEAAAADAAEAAAAOAAEAAAAEAAEAAAAPAAEAAAAFAAEAAAADAAMAAAACAAIAAAADAAQAAAACAAMAAAAQAAMAAAACAAIAAAAQAAQAAAACAAMAAAAQAAIAAAACAAsAAAAQAAEAAAAGAAEAAAADAAEAAAABAAEAAAARAAMAAAAGAAIAAAARAAQAAAAGAAMAAAARAAUAAAAGAAQAAAARAAYAAAAGAAIAAAARAAcAAAAGAAMAAAARAAgAAAAGAAQAAAARAAkAAAAGAAUAAAARAAIAAAAGAAEAAAACAAIAAAABAAEAAAACAAMAAAABAAIAAAACAAQAAAABAAMAAAACAAUAAAABAAQAAAACAAYAAAABAAMAAAACAAcAAAABAAMAAAACAAgAAAABAAQAAAACAAkAAAABAAUAAAACAAoAAAABAAYAAAADAAoAAAADAAgAAAAQAAoAAAAAAAoAAAAEAAsAAAACAAYAAAAFAAsAAAADAAYAAAAGAAsAAAAEAAYAAAAHAAsAAAAFAAYAAAAIAAsAAAACAAYAAAAJAAsAAAADAAYAAAAKAAsAAAAEAAYAAAALAAsAAAAFAAYAAAAMAAsAAAACAAYAAAANAAsAAAADAAYAAAAOAAsAAAAEAAYAAAAPAAsAAAAFAAYAAAAQAAsAAAAGAAYAAAADAAsAAAABAAYAAAARAAoAAAAGAAYAAAADAAIAAAABAAkAAAA=")
+tile_set = SubResource("TileSet_odqnm")
+
+[node name="Contorno" type="StaticBody2D" parent="Paredes_suelo(real)" unique_id=11005548]
+
+[node name="Bordes" type="CollisionPolygon2D" parent="Paredes_suelo(real)/Contorno" unique_id=968870818]
+build_mode = 1
+polygon = PackedVector2Array(64, 78, 64.04584, 64.00001, 256, 64, 256, 78, 258, 80, 272, 80.01856, 272, 160, 256, 160, 256, 175, 64, 175, 64, 160, 48, 160, 48, 78)
+
+[node name="Pintura de tortuga" type="TextureRect" parent="." unique_id=1477872991]
+offset_left = 94.0
+offset_top = 33.0
+offset_right = 142.0
+offset_bottom = 73.0
+texture = ExtResource("3_wyw6d")
+stretch_mode = 2
+
+[node name="Muebles(real)" type="TileMapLayer" parent="." unique_id=522477256]
+tile_map_data = PackedByteArray("AAAEAAgAAgAMAAIAAAAEAAkAAgAMAAMAAAAFAAgAAgANAAIAAAAFAAkAAgANAAMAAAAEAAYAAgASAAQAAAAEAAcAAgASAAUAAAAMAAcAAgAOAAUAAAANAAcAAgAPAAUAAAAOAAcAAgAMAAUAAAAKAAcAAgAKAAUAAAALAAcAAgALAAUAAAAOAAIAAgAOAAAAAAAOAAMAAgAOAAEAAAAHAAMAAgARAAAAAAAHAAQAAgARAAEAAAA=")
+tile_set = SubResource("TileSet_1j6jb")
+
+[node name="ColisionesMuebles" type="StaticBody2D" parent="Muebles(real)" unique_id=1361187725]
+
+[node name="Maceta" type="CollisionPolygon2D" parent="Muebles(real)/ColisionesMuebles" unique_id=1653614461]
+polygon = PackedVector2Array(115.352, 68.5431, 112.855, 65.9913, 112.578, 59.4453, 117.404, 55.7839, 122.286, 55.673, 127.723, 59.2788, 127.168, 66.2132, 124.45, 68.5986, 124.061, 74.5898, 123.381, 76, 116.305, 76, 115.574, 74.4234)
+
+[node name="Cama" type="CollisionPolygon2D" parent="Muebles(real)/ColisionesMuebles" unique_id=227990895]
+polygon = PackedVector2Array(64, 64, 93.4169, 64, 93.4169, 94.5376, 93.4169, 96, 64, 96)
+
+[node name="Mesa" type="CollisionPolygon2D" parent="Muebles(real)/ColisionesMuebles" unique_id=1293632922]
+polygon = PackedVector2Array(66.6344, 130.045, 70.762, 128, 91.1053, 128, 93.2674, 130.143, 96, 133.877, 96, 150.093, 94.0536, 152.648, 93.6605, 160, 65.6516, 160, 65.8482, 152.943, 64, 150.781, 64, 134.369)
+
+[node name="Silla" type="CollisionPolygon2D" parent="Muebles(real)/ColisionesMuebles" unique_id=1722663430]
+polygon = PackedVector2Array(64, 105.719, 78.6246, 105.719, 78.3912, 128, 64, 128)
+
+[node name="Alacena" type="CollisionPolygon2D" parent="Muebles(real)/ColisionesMuebles" unique_id=1064520959]
+polygon = PackedVector2Array(162, 96, 189, 96, 189.387, 127.221, 188.47, 128, 162.2, 128, 161.604, 126.992)
+
+[node name="Biblioteca" type="CollisionPolygon2D" parent="Muebles(real)/ColisionesMuebles" unique_id=1096060247]
+polygon = PackedVector2Array(192, 86, 224, 86, 224, 128, 192, 128)
+
+[node name="Estante" type="CollisionPolygon2D" parent="Muebles(real)/ColisionesMuebles" unique_id=1247497255]
+polygon = PackedVector2Array(224, 98.8533, 240.207, 98.698, 240.129, 128, 224, 128)
+
+[node name="Reloj" type="CollisionPolygon2D" parent="Muebles(real)/ColisionesMuebles" unique_id=1507147195]
+polygon = PackedVector2Array(224, 34.2978, 226.143, 32, 237.559, 32, 240.763, 36.1863, 240.721, 41.8423, 239.501, 42.7854, 239.39, 64, 224.467, 64, 224.467, 43.562, 224, 42.2861)
+
+[node name="Despertar" parent="." unique_id=880407542 instance=ExtResource("10_cama")]
+position = Vector2(63, 64)
+
+[node name="Puerta" parent="." unique_id=1682448806 instance=ExtResource("11_puerta")]
+position = Vector2(160, 37)
+
+[node name="Umbral" type="Marker2D" parent="." unique_id=1103878625]
+position = Vector2(171, 62)
+
+[node name="Recibidor" type="Marker2D" parent="." unique_id=1609897723]
+position = Vector2(171, 78)
+
+[node name="LugarDelFraile" type="Marker2D" parent="." unique_id=527955419]
+position = Vector2(191, 81)
+
+[node name="Cajonera" type="Sprite2D" parent="." unique_id=1465868677]
+position = Vector2(140, 65)
+texture = ExtResource("13_cajonera")
+
+[node name="Inicio" type="Marker2D" parent="." unique_id=816506584]
+position = Vector2(78, 76)
+
+[node name="AlLevantarse" type="Marker2D" parent="." unique_id=2091421825]
+position = Vector2(98, 77)
+
+[node name="Jugador" parent="." unique_id=1114395026 instance=ExtResource("3_p")]
+position = Vector2(78, 76)
+metadata/_edit_lock_ = true
+
+[node name="Muebles(real)2" type="TileMapLayer" parent="." unique_id=374513444]
+tile_map_data = PackedByteArray("AAAMAAUAAgAOAAMAAAAMAAYAAgAOAAQAAAANAAUAAgAPAAMAAAANAAYAAgAPAAQAAAAOAAYAAgAMAAQAAAAKAAYAAgAKAAQAAAALAAYAAgALAAQAAAA=")
+tile_set = SubResource("TileSet_1j6jb")
+
+[node name="Fraile" type="Node2D" parent="." unique_id=120710755]
+visible = false
+position = Vector2(171, 62)
+
+[node name="Animacion" type="AnimatedSprite2D" parent="Fraile" unique_id=572634453]
+position = Vector2(0, -11)
+sprite_frames = ExtResource("12_fraile")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Hablar" type="Area2D" parent="Fraile" unique_id=1107416302]
+position = Vector2(0, -3)
+script = ExtResource("4_i")
+id = "fraile"
+radio = 11.0
+pista = "Hablar"
+dialogo_archivo = "res://dialogos/fraile.json"
+lineas = PackedStringArray()
+
+[node name="HombreElegante" type="AnimatedSprite2D" parent="." unique_id=1030980921]
+position = Vector2(109, 109)
+sprite_frames = ExtResource("7_d")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(0, -22.5)
+
+[node name="Luz" type="PointLight2D" parent="HombreElegante" unique_id=2115039505]
+position = Vector2(0, -18)
+color = Color(1, 0.55, 0.45, 1)
+energy = 1.1
+texture = SubResource("LuzDiablo")
+texture_scale = 1.1
+metadata/_edit_lock_ = true
+
+[node name="Mesa" type="Area2D" parent="." unique_id=703819725]
+position = Vector2(83, 143)
+script = ExtResource("4_i")
+id = "mesa"
+radio = 13.0
+pista = "Planos"
+lineas = PackedStringArray()
+
+[node name="Planos" type="Sprite2D" parent="Mesa" unique_id=18384851]
+material = SubResource("ContornoPlanos")
+position = Vector2(0, -6)
+texture = ExtResource("9_i")
+
+[node name="Carta" type="Area2D" parent="." unique_id=685335088]
+position = Vector2(157, 112)
+script = ExtResource("4_i")
+id = "carta"
+radio = 8.0
+pista = "Leer carta"
+dialogo_archivo = "res://dialogos/carta_cuarto.json"
+lineas = PackedStringArray()
+
+[node name="Sobre" type="Sprite2D" parent="Carta" unique_id=322291671]
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("8_c")
+
+[node name="Salida" type="Area2D" parent="." unique_id=746720251]
+position = Vector2(172, 63)
+script = ExtResource("4_i")
+id = "salida"
+radio = 11.0
+pista = "Abrir puerta"
+lineas = PackedStringArray()
+
+[node name="Cama" type="Area2D" parent="." unique_id=1338693174]
+position = Vector2(80, 82)
+script = ExtResource("4_i")
+radio = 11.0
+pista = "Cama"
+lineas = PackedStringArray("Cantuña: No hay tiempo para dormir.")
+
+[node name="Silla" type="Area2D" parent="." unique_id=495216486]
+position = Vector2(70, 115)
+script = ExtResource("4_i")
+radio = 11.0
+pista = "Silla"
+lineas = PackedStringArray("Cantuña: Aquí paso las noches trazando los planos.")
+
+[node name="Alacena" type="Area2D" parent="." unique_id=1715211581]
+position = Vector2(176, 124)
+script = ExtResource("4_i")
+radio = 11.0
+pista = "Alacena"
+lineas = PackedStringArray("Cantuña: Ya no queda gran cosa en la alacena.")
+
+[node name="Biblioteca" type="Area2D" parent="." unique_id=1561484308]
+position = Vector2(209, 114)
+script = ExtResource("4_i")
+radio = 11.0
+pista = "Biblioteca"
+lineas = PackedStringArray("Cantuña: Los libros de cuentas del atrio. Ninguna cifra alcanza.")
+
+[node name="Estante" type="Area2D" parent="." unique_id=1456160534]
+position = Vector2(233, 120)
+script = ExtResource("4_i")
+radio = 11.0
+pista = "Estante"
+lineas = PackedStringArray("Cantuña: El estante guarda mis cuadernos viejos.")
+
+[node name="Maceta" type="Area2D" parent="." unique_id=834915161]
+position = Vector2(120, 69)
+script = ExtResource("4_i")
+radio = 11.0
+pista = "Maceta"
+lineas = PackedStringArray("Cantuña: Todavía queda algo verde en este cuarto.")
+
+[node name="Reloj" type="Area2D" parent="." unique_id=1085838041]
+position = Vector2(232, 61)
+script = ExtResource("4_i")
+radio = 11.0
+pista = "Reloj"
+lineas = PackedStringArray("Cantuña: Cada campanada me acerca al amanecer.")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=507030848]
+tile_map_data = PackedByteArray("AAAKAAYAAAAKAAQAAAALAAYAAAALAAQAAAAMAAUAAAAOAAMAAAAMAAYAAAAOAAQAAAANAAUAAAAPAAMAAAANAAYAAAAPAAQAAAAOAAYAAAAMAAQAAAA=")
+tile_set = SubResource("TileSet_nfuv2")

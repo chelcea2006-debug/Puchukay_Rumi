@@ -1,0 +1,67 @@
+{
+  "mostrar_ronda": false,
+  "turnos": [
+    {
+      "hablante": "Capataz",
+      "texto": "¿Qué hace un humano en la cantera? Esta piedra está marcada para el atrio.",
+      "opciones": [
+        {
+          "texto": "Mostrar el contrato",
+          "lineas": [
+            {
+              "hablante": "Capataz",
+              "texto": "Llevas su firma. Eso abre la puerta, pero la piedra tiene otro destino."
+            }
+          ]
+        },
+        {
+          "texto": "Decir que vienes de parte del amo",
+          "sospecha": 12,
+          "lineas": [
+            {
+              "hablante": "Capataz",
+              "texto": "Si fuera cierto, no vendrías a escondidas. (+12 Sospecha)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "hablante": "Capataz",
+      "texto": "Solo mi amo puede decidir dónde va cada piedra. ¿Qué vas a hacer con esta?",
+      "opciones": [
+        {
+          "texto": "«Toda piedra debe estar en su lugar»",
+          "clausula": "TODA piedra debe estar en su lugar",
+          "sospecha": -6,
+          "lineas": [
+            {
+              "hablante": "Cantuña",
+              "texto": "El contrato dice toda piedra. Si falta esta, tendrás que responder ante tu amo."
+            }
+          ]
+        },
+        {
+          "texto": "Recordar la pista del obrero",
+          "clausula": "El de la capa negra le teme a su propia palabra",
+          "lineas": [
+            {
+              "hablante": "Capataz",
+              "texto": "No me recuerdes lo que le prometí al amo. Llévatela."
+            }
+          ]
+        },
+        {
+          "texto": "Ofrecer llevarla al atrio",
+          "sospecha": 8,
+          "lineas": [
+            {
+              "hablante": "Capataz",
+              "texto": "Llévala y vete. Si la pierdes, tu nombre queda en el registro. (+8 Sospecha)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

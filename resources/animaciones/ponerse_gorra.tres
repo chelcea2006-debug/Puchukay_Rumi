@@ -1,0 +1,83 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d836y804icy6"]
+
+[ext_resource type="Texture2D" uid="uid://oslhmkrpxvjv" path="res://resources/Export/Nivel1/Animaciones/Cantuña se pone la gorra.png" id="1_arte"]
+
+[sub_resource type="AtlasTexture" id="gorra_0"]
+atlas = ExtResource("1_arte")
+region = Rect2(0, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="gorra_1"]
+atlas = ExtResource("1_arte")
+region = Rect2(32, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="gorra_2"]
+atlas = ExtResource("1_arte")
+region = Rect2(64, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="gorra_3"]
+atlas = ExtResource("1_arte")
+region = Rect2(96, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="gorra_4"]
+atlas = ExtResource("1_arte")
+region = Rect2(128, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="gorra_5"]
+atlas = ExtResource("1_arte")
+region = Rect2(160, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="gorra_6"]
+atlas = ExtResource("1_arte")
+region = Rect2(192, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="gorra_7"]
+atlas = ExtResource("1_arte")
+region = Rect2(224, 0, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="gorra_8"]
+atlas = ExtResource("1_arte")
+region = Rect2(256, 0, 32, 32)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("gorra_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("gorra_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("gorra_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("gorra_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("gorra_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("gorra_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("gorra_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("gorra_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("gorra_8")
+}],
+"loop": 0,
+"name": &"gorra",
+"speed": 8.0
+}]

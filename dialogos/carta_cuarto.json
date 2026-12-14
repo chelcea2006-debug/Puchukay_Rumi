@@ -1,0 +1,30 @@
+{
+  "variantes": [
+    {
+      "cuando": {
+        "flags": {
+          "carta_leida": false
+        }
+      },
+      "lineas": [
+        {
+          "hablante": "Carta",
+          "texto": "«Al maestro Cantuña: se le espera en el atrio de San Francisco al rayar el alba.»"
+        },
+        {
+          "hablante": "Carta",
+          "texto": "«Traiga la obra terminada. De lo contrario, responderá ante la Real Audiencia de Quito.» — El padre guardián del convento."
+        }
+      ],
+      "al_cerrar": "carta_leida"
+    },
+    {
+      "lineas": [
+        {
+          "hablante": "Cantuña",
+          "texto": "«Al rayar el alba»… Ya la leí. No hace falta leerla otra vez para sentir el miedo."
+        }
+      ]
+    }
+  ]
+}

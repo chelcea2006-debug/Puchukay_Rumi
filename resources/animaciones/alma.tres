@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://vjp70gmy1jgm"]
+
+[ext_resource type="Texture2D" uid="uid://dk1gb07k11gi0" path="res://resources/personajes/alma.png" id="1_sheet"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_sheet")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 4.0
+}]

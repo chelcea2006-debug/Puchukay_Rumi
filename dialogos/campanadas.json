@@ -1,0 +1,174 @@
+{
+  "mostrar_ronda": true,
+  "turnos": [
+    {
+      "hablante": "Diablo",
+      "texto": "Mira el atrio. Hice en una noche lo que tú no pudiste en un año.",
+      "opciones": [
+        {
+          "texto": "Admitir que el atrio casi está listo",
+          "lineas": [
+            {
+              "hablante": "Cantuña",
+              "texto": "Casi. Una obra incompleta sigue siendo una obra incompleta."
+            }
+          ]
+        },
+        {
+          "texto": "Citar «toda piedra»",
+          "clausula": "TODA piedra debe estar en su lugar",
+          "sospecha": -8,
+          "lineas": [
+            {
+              "hablante": "Diablo",
+              "texto": "Recuerdas lo que firmaste. Yo también."
+            }
+          ]
+        }
+      ],
+      "sonido": "campana"
+    },
+    {
+      "hablante": "Diablo",
+      "texto": "Nadie distinguiría mi piedra de la tuya. ¿Qué importa cuál sea?",
+      "opciones": [
+        {
+          "texto": "Guardar silencio",
+          "sospecha": 5,
+          "lineas": [
+            {
+              "hablante": "Diablo",
+              "texto": "Bien. No necesito que me contestes. (+5 Sospecha)"
+            }
+          ]
+        },
+        {
+          "texto": "Señalar el hueco en el atrio",
+          "lineas": [
+            {
+              "hablante": "Cantuña",
+              "texto": "La que trajiste tampoco está en su lugar."
+            }
+          ]
+        }
+      ],
+      "sonido": "campana"
+    },
+    {
+      "hablante": "Diablo",
+      "texto": "Dame un momento más. ¿Qué es un momento después de toda una noche?",
+      "opciones": [
+        {
+          "texto": "Mirar el horizonte",
+          "lineas": [
+            {
+              "hablante": "Cantuña",
+              "texto": "Ya asoma la luz. El tiempo se acaba."
+            }
+          ]
+        },
+        {
+          "texto": "Citar «al primer rayo del sol»",
+          "clausula": "…al primer rayo del sol",
+          "sospecha": -10,
+          "lineas": [
+            {
+              "hablante": "Diablo",
+              "texto": "Un rayo. Así lo escribimos."
+            }
+          ]
+        }
+      ],
+      "sonido": "campana"
+    },
+    {
+      "hablante": "Diablo",
+      "texto": "El convento necesitaba un atrio. Eso fue lo que prometiste.",
+      "opciones": [
+        {
+          "texto": "Sostener lo firmado",
+          "lineas": [
+            {
+              "hablante": "Cantuña",
+              "texto": "El pacto tiene palabras precisas. Cumple esas palabras."
+            }
+          ]
+        },
+        {
+          "texto": "Citar «si y solo si»",
+          "clausula": "Si y solo si se cumple todo",
+          "sospecha": -10,
+          "lineas": [
+            {
+              "hablante": "Diablo",
+              "texto": "Una condición que debí leer con más cuidado."
+            }
+          ]
+        }
+      ],
+      "sonido": "campana"
+    },
+    {
+      "hablante": "Diablo",
+      "texto": "Podría cambiar una frase y ahorrarnos esta espera.",
+      "opciones": [
+        {
+          "texto": "Pedir que respete su palabra",
+          "lineas": [
+            {
+              "hablante": "Cantuña",
+              "texto": "La obra se juzga con el pacto tal como está escrito."
+            }
+          ]
+        },
+        {
+          "texto": "Recordar la pista del obrero",
+          "clausula": "El de la capa negra le teme a su propia palabra",
+          "sospecha": -8,
+          "lineas": [
+            {
+              "hablante": "Diablo",
+              "texto": "No necesito que un obrero me explique el peso de mi palabra."
+            }
+          ]
+        },
+        {
+          "texto": "Dudar del pacto",
+          "sospecha": 10,
+          "lineas": [
+            {
+              "hablante": "Diablo",
+              "texto": "Hasta tú dudas de lo que firmaste. (+10 Sospecha)"
+            }
+          ]
+        }
+      ],
+      "sonido": "campana"
+    },
+    {
+      "hablante": "Diablo",
+      "texto": "Ya se oye la última campana. Dime, Cantuña, ¿acabamos?",
+      "opciones": [
+        {
+          "texto": "«Shuk rumi illanmi»",
+          "lineas": [
+            {
+              "hablante": "Cantuña",
+              "texto": "Falta una piedra. Y así se quedará."
+            }
+          ]
+        },
+        {
+          "texto": "Dejar que hable el amanecer",
+          "lineas": [
+            {
+              "hablante": "",
+              "texto": "Cantuña espera en silencio. La luz alcanza el hueco vacío."
+            }
+          ]
+        }
+      ],
+      "sonido": "campana"
+    }
+  ]
+}
