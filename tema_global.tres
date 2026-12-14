@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://c4yk6u3ix2b1d"]
+
+[ext_resource type="FontFile" uid="uid://c8pikxu36gkit" path="res://resources/derivados/Minecraft_pixel_1px_spacing_es.res" id="1_fuente"]
+
+[resource]
+default_font = ExtResource("1_fuente")
+default_font_size = 9
