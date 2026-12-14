@@ -128,10 +128,10 @@ Quito, 1574
 
 EQUIPO
 
-Programación — (nombre)
-Mecánicas — (nombre)
-Arte — (nombre)
-Historia y audio — (nombre)
+Wesly Paul Pinela Piza — Programación
+Luis Fabiano Mucarsel Farías — Mecánicas
+Chelcea Lilibeth Jimenez Zambrano — Arte
+Joshua Francisco Vizuete Malavé — Historia y audio
 
 
 PyWeekend 19

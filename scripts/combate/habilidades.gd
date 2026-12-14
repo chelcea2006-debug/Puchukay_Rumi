@@ -83,7 +83,8 @@ func _farol() -> void:
 	Sonido.tocar("encendido", 1.5)
 	# la luz de Cantuña se enciende de golpe
 	var luz: PointLight2D = j.luz
-	var antes := [luz.enabled, luz.energy, luz.texture_scale]
+	# energía "de diseño" (la LuzGemela reparte la energía real entre dos luces)
+	var antes := [luz.enabled, luz.get_meta("energia_total", luz.energy), luz.texture_scale]
 	luz.enabled = true
 	luz.energy = 3.0
 	luz.texture_scale = 3.0

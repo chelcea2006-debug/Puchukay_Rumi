@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://dla1ax0ln6i3d"]
 
+[ext_resource type="Texture2D" path="res://resources/Export/Personajes/Capataz.png" id="capataz_png"]
 [ext_resource type="Script" uid="uid://d4kywc06o2plp" path="res://scripts/niveles/nivel2_cantera.gd" id="1_n"]
 [ext_resource type="PackedScene" uid="uid://br16k077w2e6d" path="res://escenas/player.tscn" id="2_p"]
 [ext_resource type="Texture2D" uid="uid://c133wug0k2hpc" path="res://resources/Export/Nivel2-3/Mapa.png" id="2_x1m66"]
@@ -790,12 +791,10 @@ position = Vector2(361, 224)
 puntos = PackedVector2Array(0, 0, 0, -55)
 alcance = 46.0
 
-[node name="Capataz" type="AnimatedSprite2D" parent="." unique_id=1129179824]
+[node name="Capataz" type="Sprite2D" parent="." unique_id=1129179824]
 position = Vector2(506, 621)
-scale = Vector2(2, 2)
-sprite_frames = ExtResource("25_cap")
-animation = &"up"
-autoplay = "idle"
+texture = ExtResource("capataz_png")
+offset = Vector2(0, -9)
 
 [node name="AntesArena" type="Marker2D" parent="." unique_id=1537973567]
 position = Vector2(503, 553)

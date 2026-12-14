@@ -35,35 +35,22 @@ func _ready() -> void:
 	add_child(col)
 
 	_marca = INDICADOR.instantiate()
-	_marca.top_level = true          # se ubica en coordenadas globales (ver _ubicar_marca)
+	_marca.position = Vector2(-6, -roundf(radio) - 11)
 	_marca.hide()
 	add_child(_marca)
-	set_process(false)
 
 
 func mostrar_indicador(mostrar: bool) -> void:
 	if is_instance_valid(_marca):
-		_marca.visible = mostrar and activo
-		set_process(_marca.visible)
-		if _marca.visible:
+		if mostrar and activo:
 			_ubicar_marca()
+		_marca.visible = mostrar and activo
 
 
-func _process(_delta: float) -> void:
-	if Engine.is_editor_hint():
-		return
-	if is_instance_valid(_marca) and _marca.visible:
-		_ubicar_marca()
-
-
-# ---------------- Ubicación de la "e" ----------------
-# La tecla aparece en el BORDE del objeto, en la dirección que va del centro del objeto
-# hacia Cantuña, con 1 px de margen fuera del sprite, y nunca a menos de 5 px de Cantuña.
-# Se recalcula cada cuadro mientras Cantuña se mueve.
-
-const LADO_MARCA := 9.0
-const MARGEN_BORDE := 1.0
-const DISTANCIA_MINIMA := 5.0
+## Coloca la «e» centrada sobre el borde superior del sprite del objeto (1 px de margen).
+func _ubicar_marca() -> void:
+	var r := _rect_objeto()
+	_marca.global_position = Vector2(roundf(r.get_center().x) - 6.0, roundf(r.position.y) - 12.0)
 
 
 func _rect_objeto() -> Rect2:
@@ -97,42 +84,6 @@ func _rect_objeto() -> Rect2:
 	return r
 
 
-func _rect_jugador() -> Rect2:
-	var j := get_tree().get_first_node_in_group("jugador") as Node2D
-	if j == null:
-		return Rect2()
-	return Rect2(j.global_position + Vector2(-6, -16), Vector2(12, 22))
-
-
-func _ubicar_marca() -> void:
-	var obj := _rect_objeto()
-	var jug := _rect_jugador()
-	var centro := obj.get_center()
-	var hacia := (jug.get_center() - centro)
-	var base_ang := hacia.angle() if hacia.length() > 0.5 else -PI / 2.0
-	var mitad := Vector2(LADO_MARCA, LADO_MARCA) / 2.0
-	var mejor := Vector2.ZERO
-	# prueba la dirección hacia Cantuña y, si queda muy cerca de él, se va girando por el borde
-	for paso in 13:
-		var giro := (paso + 1) / 2 * deg_to_rad(15.0) * (1.0 if paso % 2 == 1 else -1.0)
-		var d := Vector2.RIGHT.rotated(base_ang + giro)
-		var p := _salida_rect(obj, centro, d) + d * (MARGEN_BORDE + mitad.length() * 0.75)
-		var caja := Rect2(p - mitad, Vector2(LADO_MARCA, LADO_MARCA))
-		mejor = p
-		if jug.grow(DISTANCIA_MINIMA).intersects(caja) == false:
-			break
-	_marca.global_position = (mejor - mitad).round()
-
-
-## Punto donde el rayo que sale del centro en dirección d cruza el borde del rectángulo.
-func _salida_rect(r: Rect2, c: Vector2, d: Vector2) -> Vector2:
-	var tx := INF
-	var ty := INF
-	if absf(d.x) > 0.0001:
-		tx = ((r.end.x if d.x > 0 else r.position.x) - c.x) / d.x
-	if absf(d.y) > 0.0001:
-		ty = ((r.end.y if d.y > 0 else r.position.y) - c.y) / d.y
-	return c + d * minf(tx, ty)
 
 
 func interactuar() -> void:

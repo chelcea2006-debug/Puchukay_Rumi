@@ -44,7 +44,7 @@ func _despertar() -> void:
 	await $Puerta.cerrar()
 
 	await Juego.decir([
-		["Cantuña", "Achachay… (¡qué frío!) Me quedé dormido sobre la mesa. Y los planos del atrio, sin terminar."],
+		["Cantuña", "Achachay… (¡qué frío!) Me dormí sin querer. Y los planos del atrio siguen sin terminar."],
 		["", "Muévete con las FLECHAS o WASD. Interactúa con E, ENTER o Z. ESC = pausa y controles."],
 		["Fraile", "Ave María Purísima, Cantuña. Traigo un mensaje del convento… y no es bueno."],
 	])

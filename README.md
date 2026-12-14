@@ -3,7 +3,9 @@
 RPG de acción y terror basado en la **leyenda de Cantuña** (Quito, 1574). PyWeekend 19 · ESPOL.
 Motor: **Godot 4.7** (GDScript, renderer Compatibility para web). Duración: unos 10–12 minutos.
 
-**Jugar en el navegador:** https://samperoula.github.io/goooooo/
+**Jugar en el navegador:** https://chelcea2006-debug.github.io/Puchukay_rumi/
+
+**Repositorio:** https://github.com/chelcea2006-debug/Puchukay_rumi · **Release:** [`v1.0-pyweekend`](https://github.com/chelcea2006-debug/Puchukay_rumi/releases/tag/v1.0-pyweekend)
 
 ## La leyenda
 
@@ -61,15 +63,21 @@ scripts/ui/hud_combate.gd    Habilidades, barra del jefe y avisos
 
 ## Integrantes
 
-- (nombre) — Programación
-- (nombre) — Mecánicas
-- (nombre) — Arte
-- (nombre) — Historia y audio
+<table>
+<tr>
+<td align="center" width="50%"><img src="media/equipo/Wesly.png" width="180" height="180" alt="Wesly Paul Pinela Piza" style="image-rendering:pixelated"><br><b>Wesly Paul Pinela Piza</b><br>Programación</td>
+<td align="center" width="50%"><img src="media/equipo/Chel.png" width="180" height="180" alt="Chelcea Lilibeth Jimenez Zambrano" style="image-rendering:pixelated"><br><b>Chelcea Lilibeth Jimenez Zambrano</b><br>Arte</td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="media/equipo/Sbaijder.png" width="180" height="180" alt="Luis Fabiano Mucarsel Farías" style="image-rendering:pixelated"><br><b>Luis Fabiano Mucarsel Farías</b><br>Mecánicas</td>
+<td align="center" width="50%"><img src="media/equipo/Joshua.png" width="180" height="180" alt="Joshua Francisco Vizuete Malavé" style="image-rendering:pixelated"><br><b>Joshua Francisco Vizuete Malavé</b><br>Historia y audio</td>
+</tr>
+</table>
 
 ## Créditos y licencias
 
 - Arte pixel, personajes y TV: hechos por el equipo (Aseprite).
-- Música y efectos: (indicar autor y licencia de cada archivo de `sonidos/`).
+- Música y efectos: La música fue sintetizada con scripts de python (revisar \herramientas)
 - Fuente: "Minecraft" de Idrees Hassan (https://github.com/IdreesInc/Minecraft-Font), licencia SIL Open Font License 1.1. Fan-made: no es un archivo del juego Minecraft.
 - Código: licencia del repositorio (ver `LICENSE`).
 

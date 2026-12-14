@@ -328,6 +328,15 @@ offset_bottom = 73.0
 texture = ExtResource("3_wyw6d")
 stretch_mode = 2
 
+[node name="Tortuga" type="Area2D" parent="."]
+position = Vector2(118, 80)
+script = ExtResource("4_i")
+id = "tortuga"
+radio = 14.0
+pista = "Mirar pintura"
+dialogo_archivo = "res://dialogos/tortuga.json"
+lineas = PackedStringArray()
+
 [node name="Muebles(real)" type="TileMapLayer" parent="." unique_id=522477256]
 tile_map_data = PackedByteArray("AAAEAAgAAgAMAAIAAAAEAAkAAgAMAAMAAAAFAAgAAgANAAIAAAAFAAkAAgANAAMAAAAEAAYAAgASAAQAAAAEAAcAAgASAAUAAAAMAAcAAgAOAAUAAAANAAcAAgAPAAUAAAAOAAcAAgAMAAUAAAAKAAcAAgAKAAUAAAALAAcAAgALAAUAAAAOAAIAAgAOAAAAAAAOAAMAAgAOAAEAAAAHAAMAAgARAAAAAAAHAAQAAgARAAEAAAA=")
 tile_set = SubResource("TileSet_1j6jb")

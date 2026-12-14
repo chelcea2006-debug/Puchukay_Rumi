@@ -14,7 +14,11 @@ config/name="Puchukai Rumi"
 config/description="Aventura de terror con decisiones por turnos basado en la leyenda de Cantuña (Quito, 1574)."
 run/main_scene="res://escenas/testmenu.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/use_filter=false
+boot_splash/image="res://resources/splash_hawari.png"
+config/icon="res://resources/logo_256.png"
+config/windows_native_icon="res://resources/logo.ico"
 
 [autoload]
 

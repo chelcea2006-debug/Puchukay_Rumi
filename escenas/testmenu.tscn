@@ -21,7 +21,7 @@ shader_parameter/mascara_fosforo = 0.16400000779
 shader_parameter/fuerza_barrido = 0.1
 shader_parameter/brillo = 1.0
 shader_parameter/contraste = 1.0
-shader_parameter/saturacion = 1.0
+shader_parameter/saturacion = 1.1270000535325
 shader_parameter/temperatura = 0.0
 shader_parameter/vineta = 0.3250000154375
 

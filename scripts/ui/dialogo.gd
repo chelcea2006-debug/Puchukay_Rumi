@@ -13,6 +13,7 @@ const PERFILES := {
 	"Obrero": preload("res://resources/Export/Ui/dialogo/Hombre atorado perfil.png"),
 	"Contrato": preload("res://resources/Export/Ui/dialogo/Contrato perfil.png"),
 	"Carta": preload("res://resources/Export/Ui/dialogo/Carta perfil.png"),
+	"Voz detrás de la puerta": preload("res://resources/Export/Ui/dialogo/Hombre de la puerta perfil.png"),
 }
 const CARAS := {
 	"Alma en pena": preload("res://resources/personajes/alma.png"),
